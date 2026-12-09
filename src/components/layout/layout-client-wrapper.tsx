@@ -1,18 +1,26 @@
 "use client";
 
 import { usePathname } from "next/navigation";
-import { Navbar } from "@/components/layout/navbar";
 import { AnalyticsTracker } from "@/components/analytics-tracker";
+import { SiteHeader } from "@/components/v2/site-header";
+import { SiteFooter } from "@/components/v2/site-footer";
 
 export function LayoutClientWrapper({ children }: { children: React.ReactNode }) {
-    const pathname = usePathname();
-    const isAdmin = pathname?.startsWith("/admin");
+  const pathname = usePathname();
+  const isAdmin = pathname?.startsWith("/admin");
 
-    return (
-        <>
-            <AnalyticsTracker />
-            {!isAdmin && <Navbar />}
-            {children}
-        </>
-    );
+  if (isAdmin) {
+    return <>{children}</>;
+  }
+
+  return (
+    <div className="min-h-screen flex flex-col bg-[#F5F4EF] text-[#171717]">
+      <AnalyticsTracker />
+      <SiteHeader />
+      <div id="main-content" className="flex-1">
+        {children}
+      </div>
+      <SiteFooter />
+    </div>
+  );
 }

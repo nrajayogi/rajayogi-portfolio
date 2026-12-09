@@ -2,202 +2,237 @@
 @plugin "@tailwindcss/typography";
 
 :root {
-  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --font-mono: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --font-heading: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  /* Portfolio v2 Editorial Palette */
+  --canvas: #F5F4EF;
+  --surface: #FFFFFF;
+  --surface-subtle: #ECEBE4;
+  --ink: #171717;
+  --secondary: #555555;
+  --accent: #244BFF;
+  --accent-hover: #1A3CD6;
+  --line: #D8D7D1;
 
-  /* Vyantraa Corporate Theme - Navy/Slate/Blue */
-  --background: 210 40% 98%; /* Soft white/gray background */
-  --foreground: 222.2 84% 4.9%; /* Dark Slate text */
-
+  /* Compatibility mappings for shadcn / existing UI primitives */
+  --background: 48 25% 95%;
+  --foreground: 0 0% 9%;
   --card: 0 0% 100%;
-  --card-foreground: 222.2 84% 4.9%;
-
+  --card-foreground: 0 0% 9%;
   --popover: 0 0% 100%;
-  --popover-foreground: 222.2 84% 4.9%;
+  --popover-foreground: 0 0% 9%;
+  --primary: 229 100% 57%;
+  --primary-foreground: 0 0% 100%;
+  --secondary-hsl: 48 16% 91%;
+  --secondary-foreground: 0 0% 9%;
+  --muted: 48 16% 91%;
+  --muted-foreground: 0 0% 33%;
+  --accent-hsl: 48 16% 91%;
+  --accent-foreground: 0 0% 9%;
+  --destructive: 0 72% 45%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 50 9% 84%;
+  --input: 50 9% 84%;
+  --ring: 229 100% 57%;
 
-  /* Primary Brand Color: Deep Corporate Blue */
-  --primary: 221.2 83.2% 53.3%;
-  --primary-foreground: 210 40% 98%;
-
-  /* Secondary: Slate Gray */
-  --secondary: 210 40% 96.1%;
-  --secondary-foreground: 222.2 47.4% 11.2%;
-
-  --muted: 210 40% 96.1%;
-  --muted-foreground: 215.4 16.3% 46.9%;
-
-  --accent: 210 40% 96.1%;
-  --accent-foreground: 222.2 47.4% 11.2%;
-
-  --destructive: 0 84.2% 60.2%;
-  --destructive-foreground: 210 40% 98%;
-
-  --border: 214.3 31.8% 91.4%;
-  --input: 214.3 31.8% 91.4%;
-  --ring: 221.2 83.2% 53.3%;
-
+  /* Geometry & Motion Tokens */
   --radius: 4px;
-}
-
-/* Dark Mode - Deep Slate/Navy */
-.dark {
-  --background: 222.2 84% 4.9%; 
-  --foreground: 210 40% 98%;
-
-  --card: 222.2 84% 4.9%;
-  --card-foreground: 210 40% 98%;
-
-  --popover: 222.2 84% 4.9%;
-  --popover-foreground: 210 40% 98%;
-
-  --primary: 217 91% 60%;
-  --primary-foreground: 222.2 47.4% 11.2%;
-
-  --secondary: 217.2 32.6% 17.5%;
-  --secondary-foreground: 210 40% 98%;
-
-  --muted: 217.2 32.6% 17.5%;
-  --muted-foreground: 215 20.2% 65.1%;
-
-  --accent: 217.2 32.6% 17.5%;
-  --accent-foreground: 210 40% 98%;
-
-  --destructive: 0 62.8% 30.6%;
-  --destructive-foreground: 210 40% 98%;
-
-  --border: 217.2 32.6% 17.5%;
-  --input: 217.2 32.6% 17.5%;
-  --ring: 212.7 26.8% 83.9%;
+  --ease-editorial: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --duration-fast: 160ms;
+  --duration-base: 220ms;
 }
 
 @theme inline {
-  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --font-mono: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --font-heading: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-sans: var(--font-geist), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-serif-expressive: var(--font-newsreader), Georgia, "Times New Roman", serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-surface-subtle: var(--surface-subtle);
+  --color-ink: var(--ink);
+  --color-ink-secondary: var(--secondary);
+  --color-cobalt: var(--accent);
+  --color-cobalt-hover: var(--accent-hover);
+  --color-line: var(--line);
 
   --color-background: hsl(var(--background));
   --color-foreground: hsl(var(--foreground));
-
   --color-card: hsl(var(--card));
   --color-card-foreground: hsl(var(--card-foreground));
-
   --color-popover: hsl(var(--popover));
   --color-popover-foreground: hsl(var(--popover-foreground));
-
   --color-primary: hsl(var(--primary));
   --color-primary-foreground: hsl(var(--primary-foreground));
-
-  --color-secondary: hsl(var(--secondary));
+  --color-secondary: hsl(var(--secondary-hsl));
   --color-secondary-foreground: hsl(var(--secondary-foreground));
-
   --color-muted: hsl(var(--muted));
   --color-muted-foreground: hsl(var(--muted-foreground));
-
-  --color-accent: hsl(var(--accent));
+  --color-accent: hsl(var(--accent-hsl));
   --color-accent-foreground: hsl(var(--accent-foreground));
-
   --color-destructive: hsl(var(--destructive));
   --color-destructive-foreground: hsl(var(--destructive-foreground));
-
   --color-border: hsl(var(--border));
   --color-input: hsl(var(--input));
   --color-ring: hsl(var(--ring));
 
-  --radius: 4px;
-  --radius-xs: 4px;
-  --radius-sm: 4px;
+  --radius-sm: 2px;
   --radius-md: 4px;
-  --radius-lg: 4px;
-  --radius-xl: 4px;
-  --radius-2xl: 4px;
-  --radius-3xl: 4px;
-  --radius-4xl: 4px;
-}
-
-/* Universal strict 4px radius enforcement */
-[class*="rounded-xl"],
-[class*="rounded-2xl"],
-[class*="rounded-3xl"],
-[class*="rounded-lg"],
-[class*="rounded-md"],
-[class*="rounded-sm"] {
-  border-radius: 4px !important;
-}
-
-/* Universal Consistent Typography Stack */
-*,
-*::before,
-*::after,
-html,
-body,
-input,
-button,
-select,
-textarea,
-pre,
-code,
-kbd,
-samp,
-.font-mono,
-.font-heading,
-.font-sans {
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+  --radius-lg: 6px;
 }
 
 html {
   scroll-behavior: smooth;
+  background-color: var(--canvas);
+  color: var(--ink);
 }
 
 body {
-  background-color: var(--color-background);
-  color: var(--color-foreground);
-  font-family: var(--font-sans);
+  background-color: var(--canvas);
+  color: var(--ink);
+  font-family: var(--font-geist), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-feature-settings: "kern" 1, "liga" 1;
   -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
 
-@layer utilities {
-  .container-custom {
-    @apply mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl;
+/* Visible, accessible keyboard focus treatment (WCAG 2.2 AA) */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* Skip to main content link */
+.skip-link {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 100;
+  padding: 12px 18px;
+  background-color: var(--ink);
+  color: var(--surface);
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 4px;
+  text-decoration: none;
+  transform: translateY(-160%);
+  transition: transform var(--duration-fast) var(--ease-editorial);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+/* Editorial Fluid Type Scale (Section 2 Binding Specification) */
+.font-expressive-serif {
+  font-family: var(--font-newsreader), Georgia, "Times New Roman", serif;
+}
+
+.hero-display-type {
+  font-size: clamp(3.125rem, min(14vw, 19.2svh), 11.25rem);
+  line-height: 0.94;
+  letter-spacing: -0.044em;
+}
+
+.type-hero {
+  font-size: clamp(2.625rem, 5.2vw, 5.25rem); /* 42px -> 84px */
+  line-height: 1.04;
+  letter-spacing: -0.03em;
+  font-weight: 500;
+}
+
+.type-page-title {
+  font-size: clamp(2.25rem, 4.1vw, 4.125rem); /* 36px -> 66px */
+  line-height: 1.07;
+  letter-spacing: -0.025em;
+  font-weight: 500;
+}
+
+.type-section-heading {
+  font-size: clamp(1.75rem, 2.8vw, 2.75rem); /* 28px -> 44px */
+  line-height: 1.14;
+  letter-spacing: -0.02em;
+  font-weight: 500;
+}
+
+.type-project-title {
+  font-size: clamp(1.5rem, 2.1vw, 2.125rem); /* 24px -> 34px */
+  line-height: 1.18;
+  letter-spacing: -0.018em;
+  font-weight: 500;
+}
+
+.type-body {
+  font-size: clamp(1.0625rem, 1.2vw, 1.1875rem); /* 17px -> 19px */
+  line-height: 1.65;
+  color: var(--ink);
+}
+
+.type-body-secondary {
+  font-size: clamp(1rem, 1.15vw, 1.125rem); /* 16px -> 18px */
+  line-height: 1.62;
+  color: var(--secondary);
+}
+
+.type-meta {
+  font-size: 1rem; /* 16px */
+  line-height: 1.5;
+}
+
+.type-caption {
+  font-size: 0.875rem; /* 14px — genuinely secondary caption context only */
+  line-height: 1.5;
+  color: var(--secondary);
+}
+
+/* Consistent editorial container gutters: 20px mobile, 32px tablet, 64px desktop; max 1280px */
+.editorial-container {
+  width: 100%;
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline: 20px;
+}
+
+@media (min-width: 768px) {
+  .editorial-container {
+    padding-inline: 32px;
   }
-  
-  .section-padding {
-    @apply py-16 lg:py-24;
+}
+
+@media (min-width: 1024px) {
+  .editorial-container {
+    padding-inline: 64px;
   }
 }
 
-/* Swiper Coverflow 3D Carousel (What Homemade Provides) */
-.swiper-coverflow {
-  overflow: visible !important;
+/* Editorial links with crisp underline affordance */
+.editorial-link {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--line);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 5px;
+  transition:
+    color var(--duration-fast) var(--ease-editorial),
+    text-decoration-color var(--duration-fast) var(--ease-editorial);
 }
 
-.swiper-coverflow .swiper-slide {
-  transition: all 0.5s ease;
-  filter: brightness(0.85);
-  opacity: 0.85;
+.editorial-link:hover {
+  color: var(--accent);
+  text-decoration-color: var(--accent);
 }
 
-.swiper-coverflow .swiper-slide-active {
-  filter: brightness(1);
-  opacity: 1;
-  z-index: 25 !important;
-  transform: scale(1.05);
-}
+/* Reduced motion compliance */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 
-.profile-swiper-pagination .swiper-pagination-bullet,
-.homemade-swiper-pagination .swiper-pagination-bullet {
-  width: 8px;
-  height: 8px;
-  background: var(--foreground);
-  opacity: 0.25;
-  transition: all 0.3s ease;
-  cursor: pointer;
-}
-
-.profile-swiper-pagination .swiper-pagination-bullet-active,
-.homemade-swiper-pagination .swiper-pagination-bullet-active {
-  opacity: 1;
-  background: var(--primary);
-  width: 28px;
-  border-radius: 9999px;
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
