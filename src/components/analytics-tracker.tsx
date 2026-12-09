@@ -3,254 +3,227 @@
 import { useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
 
-export interface GeoData {
-    city?: string | null;
-    region?: string | null;
-    country?: string | null;
-    latitude?: number | null;
-    longitude?: number | null;
-    isp?: string | null;
-}
+const SESSION_KEY = "portfolio_session_id";
+const COMPANY_KEY = "portfolio_link_source";
+const RETURNING_KEY = "portfolio_returning_flag";
+const SESSION_RETURNING_KEY = "portfolio_session_is_returning";
 
-// Client-side cache for high-accuracy visitor geolocation
-async function getClientGeo(): Promise<GeoData | null> {
-    if (typeof window === "undefined") return null;
-    try {
-        const cached = sessionStorage.getItem("visitor_geo_cache");
-        if (cached) {
-            return JSON.parse(cached);
-        }
-
-        // Fast non-blocking lookup for exact city/region/country
-        const res = await fetch("https://freeipapi.com/api/json", {
-            signal: AbortSignal.timeout(2000)
-        });
-
-        if (res.ok) {
-            const data = await res.json();
-            const geo: GeoData = {
-                city: data.cityName && data.cityName !== "-" ? data.cityName : null,
-                region: data.regionName && data.regionName !== "-" ? data.regionName : null,
-                country: data.countryCode && data.countryCode !== "-" ? data.countryCode : null,
-                latitude: data.latitude ? Number(data.latitude) : null,
-                longitude: data.longitude ? Number(data.longitude) : null,
-                isp: data.isp || null
-            };
-            sessionStorage.setItem("visitor_geo_cache", JSON.stringify(geo));
-            return geo;
-        }
-    } catch (_) {
-        // Fallback gracefully
+export function getCompanyLinkSource(): string | null {
+  if (typeof window === "undefined") return null;
+  try {
+    const params = new URLSearchParams(window.location.search);
+    const tag = params.get("c") || params.get("company") || params.get("ref");
+    if (tag && tag.trim()) {
+      const clean = tag
+        .trim()
+        .replace(/[^a-zA-Z0-9 ._\-&]/g, "")
+        .slice(0, 64);
+      if (clean) {
+        sessionStorage.setItem(COMPANY_KEY, clean);
+        return clean;
+      }
     }
+    return sessionStorage.getItem(COMPANY_KEY);
+  } catch {
     return null;
+  }
 }
 
-// Helper to extract and persist company attribution across all pages visited in session
-export function getTrackedCompany(): string | null {
-    if (typeof window === "undefined") return null;
-    try {
-        const urlParams = new URLSearchParams(window.location.search);
-        const companyParam = urlParams.get("c") || urlParams.get("company") || urlParams.get("ref");
-        if (companyParam && companyParam.trim()) {
-            const clean = companyParam.trim().slice(0, 80);
-            sessionStorage.setItem("tracked_company", clean);
-            return clean;
-        }
-        return sessionStorage.getItem("tracked_company");
-    } catch (_) {
-        return null;
+export function getAnonymousSession(): { sessionId: string; isReturning: boolean } {
+  if (typeof window === "undefined") return { sessionId: "ssr", isReturning: false };
+  try {
+    let sessionId = sessionStorage.getItem(SESSION_KEY);
+    let isReturning = sessionStorage.getItem(SESSION_RETURNING_KEY) === "1";
+
+    if (!sessionId) {
+      sessionId = `s_${Math.random().toString(36).slice(2, 9)}_${Date.now().toString(36)}`;
+      sessionStorage.setItem(SESSION_KEY, sessionId);
+
+      // Privacy-conscious returning visit check via simple first-party localStorage flag (zero IP/fingerprinting)
+      const hasVisitedBefore = localStorage.getItem(RETURNING_KEY) === "1";
+      isReturning = hasVisitedBefore;
+      sessionStorage.setItem(SESSION_RETURNING_KEY, isReturning ? "1" : "0");
+      localStorage.setItem(RETURNING_KEY, "1");
     }
+
+    return { sessionId, isReturning };
+  } catch {
+    return { sessionId: "ephemeral", isReturning: false };
+  }
 }
 
-// Helper to retrieve or establish persistent browser session ID
-export function getSessionId(): string {
-    if (typeof window === "undefined") return "anon";
-    try {
-        let sid = sessionStorage.getItem("portfolio_session_id");
-        if (!sid) {
-            sid = "ses_" + Math.random().toString(36).substring(2, 9) + "_" + Date.now().toString(36);
-            sessionStorage.setItem("portfolio_session_id", sid);
-        }
-        return sid;
-    } catch (_) {
-        return "anon";
-    }
+function getSafeReferrerHost(): string {
+  if (typeof document === "undefined" || !document.referrer) return "Direct";
+  try {
+    const refUrl = new URL(document.referrer);
+    if (refUrl.hostname === window.location.hostname) return "Internal";
+    return refUrl.hostname;
+  } catch {
+    return "Direct";
+  }
 }
 
-export async function trackPortfolioAction(
-    action = "PAGE_VIEW", 
-    metadata?: { path?: string; pageTitle?: string; details?: string }
-) {
-    if (typeof window === "undefined") return;
+export async function trackPortfolioEvent(
+  action:
+    | "PAGE_VIEW"
+    | "RESUME_VIEW"
+    | "RESUME_DOWNLOAD"
+    | "CONTACT_CLICK"
+    | "LINKEDIN_CLICK"
+    | "EXTERNAL_LINK" = "PAGE_VIEW",
+  metadata?: { path?: string; pageTitle?: string }
+): Promise<string | undefined> {
+  if (typeof window === "undefined") return undefined;
 
-    const pathname = metadata?.path || window.location.pathname;
-    // Skip tracking for admin portal visits
-    if (pathname.startsWith("/admin")) return;
+  const currentPath = metadata?.path || window.location.pathname;
+  if (currentPath.startsWith("/admin")) return undefined;
 
-    try {
-        const clientGeo = await getClientGeo();
-        const timeZone = Intl.DateTimeFormat().resolvedOptions().timeZone;
-        const referrer = document.referrer ? new URL(document.referrer).hostname : "Direct";
-        const company = getTrackedCompany();
-        const sessionId = getSessionId();
+  try {
+    const { sessionId, isReturning } = getAnonymousSession();
+    const company = getCompanyLinkSource();
+    const referrer = getSafeReferrerHost();
 
-        const res = await fetch("/api/analytics/track", {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({
-                path: pathname,
-                action,
-                pageTitle: metadata?.pageTitle || document.title,
-                clientGeo,
-                userAgent: navigator.userAgent,
-                referrer,
-                timeZone,
-                language: navigator.language,
-                company,
-                sessionId,
-                durationSeconds: 0,
-                scrollDepth: 0
-            }),
-        });
+    const res = await fetch("/api/analytics/track", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        path: currentPath,
+        action,
+        pageTitle: metadata?.pageTitle || document.title,
+        referrer,
+        company,
+        sessionId,
+        isReturning,
+        durationSeconds: 0,
+        scrollDepth: 0,
+      }),
+      keepalive: action !== "PAGE_VIEW",
+    });
 
-        if (res.ok) {
-            const data = await res.json();
-            return data.id as string | undefined;
-        }
-    } catch (error) {
-        console.debug("Telemetry error:", error);
+    if (res.ok) {
+      const data = await res.json();
+      return typeof data.id === "string" ? data.id : undefined;
     }
+  } catch {
+    // Non-blocking: analytics never degrades portfolio experience
+  }
+  return undefined;
 }
 
 export function AnalyticsTracker() {
-    const pathname = usePathname();
-    const currentRecordIdRef = useRef<string | null>(null);
+  const pathname = usePathname();
+  const activeRecordIdRef = useRef<string | null>(null);
 
-    useEffect(() => {
-        // Skip tracking for admin portal
-        if (pathname.startsWith("/admin")) return;
+  useEffect(() => {
+    if (!pathname || pathname.startsWith("/admin")) return;
 
-        // Attach global helper to window for custom button triggers
-        if (typeof window !== "undefined") {
-            // eslint-disable-next-line @typescript-eslint/no-explicit-any
-            (window as any).trackPortfolioAction = trackPortfolioAction;
-        }
+    const { sessionId } = getAnonymousSession();
+    const company = getCompanyLinkSource();
+    let activeSeconds = 0;
+    let maxScrollDepth = 0;
+    let isFocused = typeof document !== "undefined" ? !document.hidden : true;
 
-        const company = getTrackedCompany();
-        const sessionId = getSessionId();
-        let activeSeconds = 0;
-        let maxScrollDepth = 0;
-        let isTabFocused = typeof document !== "undefined" ? !document.hidden : true;
+    const measureScroll = () => {
+      const scrollTop = window.scrollY || document.documentElement.scrollTop;
+      const winHeight = window.innerHeight;
+      const docHeight = document.documentElement.scrollHeight;
+      if (docHeight > 0) {
+        const depth = Math.min(100, Math.round(((scrollTop + winHeight) / docHeight) * 100));
+        if (depth > maxScrollDepth) maxScrollDepth = depth;
+      }
+    };
 
-        // Measure initial scroll depth
-        const calculateScroll = () => {
-            if (typeof window === "undefined") return;
-            const scrollTop = window.scrollY || document.documentElement.scrollTop;
-            const winHeight = window.innerHeight;
-            const docHeight = document.documentElement.scrollHeight;
-            if (docHeight > 0) {
-                const current = Math.min(100, Math.round(((scrollTop + winHeight) / docHeight) * 100));
-                if (current > maxScrollDepth) {
-                    maxScrollDepth = current;
-                }
-            }
-        };
+    measureScroll();
 
-        calculateScroll();
+    trackPortfolioEvent("PAGE_VIEW", {
+      path: pathname,
+      pageTitle: document.title,
+    }).then((id) => {
+      if (id) activeRecordIdRef.current = id;
+    });
 
-        // 1. Initial Page View tracking
-        trackPortfolioAction("PAGE_VIEW", {
-            path: pathname,
-            pageTitle: document.title
-        }).then((id) => {
-            if (id) currentRecordIdRef.current = id;
-        });
+    const timer = window.setInterval(() => {
+      if (isFocused && !document.hidden) {
+        activeSeconds += 1;
+      }
+    }, 1000);
 
-        // 2. Active Tab Focus & Dwell Time counter (counts only when visible and focused)
-        const timerInterval = setInterval(() => {
-            if (isTabFocused && !document.hidden) {
-                activeSeconds += 1;
-            }
-        }, 1000);
+    const flushEngagement = () => {
+      if (activeSeconds <= 0 && maxScrollDepth <= 0) return;
+      const payload = JSON.stringify({
+        action: "HEARTBEAT",
+        recordId: activeRecordIdRef.current,
+        sessionId,
+        path: pathname,
+        company,
+        durationSeconds: activeSeconds,
+        scrollDepth: maxScrollDepth,
+      });
 
-        // 3. Scroll depth listener (passive)
-        const onScroll = () => {
-            calculateScroll();
-        };
-        window.addEventListener("scroll", onScroll, { passive: true });
+      if (navigator.sendBeacon) {
+        navigator.sendBeacon(
+          "/api/analytics/track",
+          new Blob([payload], { type: "application/json" })
+        );
+      } else {
+        fetch("/api/analytics/track", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: payload,
+          keepalive: true,
+        }).catch(() => {});
+      }
+    };
 
-        // 4. Tab visibility change & focus listeners
-        const sendEngagementBeacon = () => {
-            if (activeSeconds <= 0 && maxScrollDepth <= 0) return;
-            const payload = JSON.stringify({
-                action: "HEARTBEAT",
-                recordId: currentRecordIdRef.current,
-                sessionId,
-                path: pathname,
-                company,
-                durationSeconds: activeSeconds,
-                scrollDepth: maxScrollDepth
-            });
+    const onVisibility = () => {
+      isFocused = !document.hidden;
+      if (document.hidden) flushEngagement();
+    };
+    const onFocus = () => {
+      isFocused = true;
+    };
+    const onBlur = () => {
+      isFocused = false;
+      flushEngagement();
+    };
 
-            if (navigator.sendBeacon) {
-                const blob = new Blob([payload], { type: "application/json" });
-                navigator.sendBeacon("/api/analytics/track", blob);
-            } else {
-                fetch("/api/analytics/track", {
-                    method: "POST",
-                    headers: { "Content-Type": "application/json" },
-                    body: payload,
-                    keepalive: true
-                }).catch(() => {});
-            }
-        };
+    const heartbeat = window.setInterval(() => {
+      if (activeSeconds > 0) flushEngagement();
+    }, 15000);
 
-        const onVisibilityChange = () => {
-            isTabFocused = !document.hidden;
-            if (document.hidden) {
-                sendEngagementBeacon();
-            }
-        };
+    const onClick = (event: MouseEvent) => {
+      const target = (event.target as HTMLElement | null)?.closest("[data-track-action]");
+      if (!target) return;
+      const action = target.getAttribute("data-track-action");
+      const title = target.getAttribute("data-track-title") || document.title;
+      if (
+        action === "RESUME_VIEW" ||
+        action === "RESUME_DOWNLOAD" ||
+        action === "CONTACT_CLICK" ||
+        action === "LINKEDIN_CLICK" ||
+        action === "EXTERNAL_LINK"
+      ) {
+        trackPortfolioEvent(action, { path: pathname, pageTitle: title });
+      }
+    };
 
-        const onFocus = () => { isTabFocused = true; };
-        const onBlur = () => { 
-            isTabFocused = false; 
-            sendEngagementBeacon();
-        };
+    window.addEventListener("scroll", measureScroll, { passive: true });
+    document.addEventListener("visibilitychange", onVisibility);
+    window.addEventListener("focus", onFocus);
+    window.addEventListener("blur", onBlur);
+    document.addEventListener("click", onClick, { capture: true });
 
-        document.addEventListener("visibilitychange", onVisibilityChange);
-        window.addEventListener("focus", onFocus);
-        window.addEventListener("blur", onBlur);
+    return () => {
+      flushEngagement();
+      window.clearInterval(timer);
+      window.clearInterval(heartbeat);
+      window.removeEventListener("scroll", measureScroll);
+      document.removeEventListener("visibilitychange", onVisibility);
+      window.removeEventListener("focus", onFocus);
+      window.removeEventListener("blur", onBlur);
+      document.removeEventListener("click", onClick, { capture: true });
+    };
+  }, [pathname]);
 
-        // 5. Periodic heartbeat sync every 12 seconds
-        const heartbeatInterval = setInterval(() => {
-            if (activeSeconds > 0) {
-                sendEngagementBeacon();
-            }
-        }, 12000);
-
-        // 6. Global delegate listener for elements with data-track-action
-        const handleGlobalClick = (e: MouseEvent) => {
-            const target = (e.target as HTMLElement).closest("[data-track-action]");
-            if (target) {
-                const action = target.getAttribute("data-track-action") || "CLICK";
-                const title = target.getAttribute("data-track-title") || "";
-                trackPortfolioAction(action, { pageTitle: title });
-            }
-        };
-        document.addEventListener("click", handleGlobalClick, { capture: true });
-
-        return () => {
-            sendEngagementBeacon();
-            clearInterval(timerInterval);
-            clearInterval(heartbeatInterval);
-            window.removeEventListener("scroll", onScroll);
-            document.removeEventListener("visibilitychange", onVisibilityChange);
-            window.removeEventListener("focus", onFocus);
-            window.removeEventListener("blur", onBlur);
-            document.removeEventListener("click", handleGlobalClick, { capture: true });
-        };
-    }, [pathname]);
-
-    return null;
+  return null;
 }

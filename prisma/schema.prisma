@@ -44,10 +44,11 @@ model PageView {
   action          String?  // e.g. "Viewed Case Study", "Opened CV Dossier", "Downloaded PDF"
   pageTitle       String?  // Human readable title of accessed content
   isp             String?  // Network / Organization / ISP
-  company         String?  // Identified company or trackable application tag (e.g. ASML, Philips)
+  company         String?  // Shared-link attribution tag (e.g. ?c=ASML)
   durationSeconds Int?     // Active reading time in seconds
   scrollDepth     Int?     // Max percentage scrolled (0-100)
-  sessionId       String?  // Recruiter session identifier
+  sessionId       String?  // Anonymous browser session identifier
+  isReturning     Boolean  @default(false) // First-party returning visit flag (no IP/fingerprinting)
 }
 
 model Image {
