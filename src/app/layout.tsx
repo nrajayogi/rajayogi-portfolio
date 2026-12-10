@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Newsreader } from "next/font/google";
 import "./globals.css";
 import { LayoutClientWrapper } from "@/components/layout/layout-client-wrapper";
+import { VercelAnalytics } from "@/components/v2/vercel-analytics";
 
 const geist = Geist({
   subsets: ["latin"],
@@ -22,8 +23,8 @@ const newsreader = Newsreader({
 export const metadata: Metadata = {
   metadataBase: new URL("https://rajayogi-portfolio.vercel.app"),
   title: {
-    default: "Rajayogi Nandina — Product Designer",
-    template: "%s — Rajayogi Nandina",
+    default: "Rajayogi Nandina | Product Designer",
+    template: "%s | Rajayogi Nandina",
   },
   description:
     "Product designer with a background in interaction technology and computer science, based in Almere, the Netherlands. Designing digital products, researching how people use them, and building functional prototypes.",
@@ -35,7 +36,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://rajayogi-portfolio.vercel.app",
     siteName: "Rajayogi Nandina",
-    title: "Rajayogi Nandina — Product Designer",
+    title: "Rajayogi Nandina | Product Designer",
     description:
       "Making complex technology feel human. Product design, UX research, interaction design, and functional prototyping.",
     images: [
@@ -61,6 +62,7 @@ export default function RootLayout({
           Skip to main content
         </a>
         <LayoutClientWrapper>{children}</LayoutClientWrapper>
+        <VercelAnalytics />
       </body>
     </html>
   );

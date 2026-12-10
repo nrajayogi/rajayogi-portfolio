@@ -22,7 +22,7 @@ export default function WorkIndexPage() {
         <header className="max-w-[760px] space-y-4">
           <h1 className="type-page-title text-[#171717]">Selected work</h1>
           <p className="type-body-secondary">
-            Product design, UX research, and functional prototyping across industrial XR, consumer mobility, cybersecurity, civic platforms, healthcare, and clean energy.
+            Product design, UX research, design systems, and functional prototyping across industrial XR, consumer mobility, cybersecurity, civic platforms, healthcare, and clean energy.
           </p>
         </header>
 

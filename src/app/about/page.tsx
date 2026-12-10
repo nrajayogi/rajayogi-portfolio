@@ -5,7 +5,7 @@ import { ABOUT_CONTENT } from "@/content/about";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Rajayogi Nandina — Product designer based in Almere, the Netherlands. Background in Computer Science & Engineering and MSc in Interaction Technology at the University of Twente.",
+    "Rajayogi Nandina, product designer based in Almere, the Netherlands. Background in Computer Science & Engineering and MSc in Interaction Technology at the University of Twente.",
   alternates: {
     canonical: "/about",
   },

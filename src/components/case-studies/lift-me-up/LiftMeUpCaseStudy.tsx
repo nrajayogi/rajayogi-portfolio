@@ -382,7 +382,7 @@ export function LiftMeUpCaseStudy() {
               </div>
               <h3 className="text-2xl font-medium text-foreground mb-3">System Opportunity</h3>
               <p className="text-muted-foreground text-sm leading-relaxed mb-4">
-                Let the hoist sense worker posture, anticipate assembly targets, and collaborate proactively to keep components inside the comfort envelope—all while preserving absolute worker veto power.
+                Let the hoist sense worker posture, anticipate assembly targets, and collaborate proactively to keep components inside the comfort envelope, while preserving absolute worker veto power.
               </p>
               <div className="p-4 rounded-[4px] bg-primary/5 border border-primary/20 text-xs text-foreground font-medium">
                 The research goal was not creating another AR visual overlay, but engineering the interactive behaviour of an autonomous industrial machine.
@@ -417,7 +417,7 @@ export function LiftMeUpCaseStudy() {
                 <span className="text-xs font-mono text-primary font-bold block mb-1">DIMENSION 01</span>
                 <h4 className="text-lg font-medium text-foreground mb-2">Cue &amp; Modality</h4>
                 <p className="text-xs text-muted-foreground leading-relaxed">
-                  How the system communicates intent—hands-free speech vs visual holographic nudges vs physical stops.
+                  How the system communicates intent: hands-free speech vs visual holographic nudges vs physical stops.
                 </p>
               </div>
 
@@ -425,7 +425,7 @@ export function LiftMeUpCaseStudy() {
                 <span className="text-xs font-mono text-primary font-bold block mb-1">DIMENSION 02</span>
                 <h4 className="text-lg font-medium text-foreground mb-2">Timing &amp; Cadence</h4>
                 <p className="text-xs text-muted-foreground leading-relaxed">
-                  When assistance triggers—pre-task calibration, in-situ during reaching strain, or on explicit demand.
+                  When assistance triggers: pre-task calibration, in-situ during reaching strain, or on explicit demand.
                 </p>
               </div>
 

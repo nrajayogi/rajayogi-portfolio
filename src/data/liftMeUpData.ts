@@ -122,7 +122,7 @@ export const process: ProcessStep[] = [
   {
     number: "03",
     title: "Initiative spectrum",
-    body: "Formulating three distinct machine agency models—Voice (I decide), Nudge (We decide), and Semi-Automatic (It decides)—to test where autonomy belongs.",
+    body: "Formulating three distinct machine agency models (Voice: I decide, Nudge: We decide, and Semi-Automatic: It decides) to test where autonomy belongs.",
   },
   {
     number: "04",

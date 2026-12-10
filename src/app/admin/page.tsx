@@ -33,7 +33,7 @@ export default function AdminPage() {
           </div>
           <div>
             <h1 className="font-semibold text-base text-white tracking-tight">
-              Rajayogi Nandina — Private Analytics
+              Rajayogi Nandina · Private Analytics
             </h1>
             <p className="text-xs text-neutral-400">
               Privacy-first engagement &amp; shared application link attribution

@@ -36,7 +36,7 @@ export function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
         {
             role: "Project-based UI/UX Designer",
             company: "Homemade B.V.",
-            period: "Sep 2024 — Feb 2026",
+            period: "Sep 2024 to Feb 2026",
             location: "Enschede, Netherlands",
             domain: "Food Tech & Behavioral Incentive Architecture",
             tag: "PRODUCTION",
@@ -46,7 +46,7 @@ export function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
         {
             role: "UI/UX Design Intern",
             company: "AXAL Power B.V.",
-            period: "April 2025 — August",
+            period: "April 2025 to August",
             location: "Enschede, Netherlands",
             domain: "CleanTech Hardware UI & CPMS Cloud Energy",
             tag: "CLEANTECH",
@@ -55,7 +55,7 @@ export function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
         {
             role: "Visiting Project Research Engineer",
             company: "IIT Kanpur",
-            period: "Aug 2022 — June 2024",
+            period: "Aug 2022 to June 2024",
             location: "Kanpur, India",
             domain: "Systems Research & Threat Telemetry",
             tag: "RESEARCH"
@@ -63,7 +63,7 @@ export function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
         {
             role: "User Experience Specialist",
             company: "C3i Hub IIT Kanpur",
-            period: "Jul 2022 — June 2024",
+            period: "Jul 2022 to June 2024",
             location: "Kanpur, India",
             domain: "Cybersecurity & Forensic Investigative Workbench",
             tag: "CYBERSEC"
@@ -71,7 +71,7 @@ export function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
         {
             role: "User Experience Lead",
             company: "Brang",
-            period: "Nov 2021 — May 2022",
+            period: "Nov 2021 to May 2022",
             location: "Australia",
             domain: "Product UX Architecture",
             tag: "LEAD"
@@ -79,7 +79,7 @@ export function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
         {
             role: "User Interface & UX Designer (Intern)",
             company: "Superworld",
-            period: "Feb 2021 — Oct 2021",
+            period: "Feb 2021 to Oct 2021",
             location: "United States",
             domain: "Spatial & Virtual Worlds",
             tag: "XR / VIRTUAL"
@@ -90,7 +90,7 @@ export function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
         {
             institution: "University of Twente",
             degree: "Masters in Interaction Technology",
-            period: "Sep 2024 — July 2026",
+            period: "Sep 2024 to July 2026",
             grade: "GPA 7.2",
             location: "Enschede, Netherlands",
             highlight: "Thesis: Worker-Centered Industrial XR Hoist Assistance"
@@ -105,7 +105,7 @@ export function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
         {
             institution: "University of Illinois at Chicago (UIC)",
             degree: "Engineering & Design Foundation",
-            period: "August 2017 — December 2019",
+            period: "August 2017 to December 2019",
             location: "Chicago, USA"
         },
         {
@@ -118,7 +118,7 @@ export function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
 
     const ventures = [
         { name: "Startnew", role: "Co-Founder", location: "Netherlands", status: "Paused" },
-        { name: "KISSS", role: "Co-Founder", location: "India", status: "August 2022 — Present (Paused)" }
+        { name: "KISSS", role: "Co-Founder", location: "India", status: "August 2022 to Present (Paused)" }
     ];
 
     return (

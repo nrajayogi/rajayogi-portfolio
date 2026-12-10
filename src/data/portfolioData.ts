@@ -105,7 +105,7 @@ export const CAPABILITIES = [
   },
   {
     title: "Rapid Prototyping & Code",
-    desc: "Next.js, React Native, TypeScript, Tailwind CSS, Python, and Unity—bridging high-fidelity design with robust engineering."
+    desc: "Next.js, React Native, TypeScript, Tailwind CSS, Python, and Unity, bridging high-fidelity design with robust engineering."
   }
 ];
 
@@ -176,7 +176,7 @@ export const WORK_CASE_STUDIES: CaseStudy[] = [
     number: "02",
     title: "Homemade: Behavioral Incentive Architecture & Food App",
     category: "Mobile App & Behavioral Platform UX",
-    year: "2024 — 2026",
+    year: "2024 to 2026",
     tagline: "Master's Internship: Engineering a transparent, research-backed incentive system to give 'time back to the chef' and encourage sustainable pickup.",
     role: "Lead Interaction Designer & Full-Stack Engineer",
     domain: "Homemade B.V. / Univ of Twente (Enschede, NL)",
@@ -237,7 +237,7 @@ export const WORK_CASE_STUDIES: CaseStudy[] = [
     number: "03",
     title: "Homemade Chefs: Culinary Creator Marketplace",
     category: "Web Platform & Creator Marketplace",
-    year: "2024 — 2026",
+    year: "2024 to 2026",
     tagline: "Live partner portal empowering home chefs with interactive earnings calculators, food safety compliance, and live kitchen dispatch.",
     role: "Lead Product & Web Experience Designer",
     domain: "Homemade B.V. (Enschede, NL)",
@@ -273,7 +273,7 @@ export const WORK_CASE_STUDIES: CaseStudy[] = [
       { label: "Core Web Vitals", value: "99 / 100", detail: "Lighthouse performance on Next.js 16 SSR" },
       { label: "Revenue Split", value: "85% / 15%", detail: "Transparent creator payout model with iDeal / Stripe" }
     ],
-    context: "Independent culinary creators face steep barriers to launching food businesses—from complex commercial permitting and food safety certifications to erratic order logistics and opaque margin calculations.",
+    context: "Independent culinary creators face steep barriers to launching food businesses, from complex commercial permitting and food safety certifications to erratic order logistics and opaque margin calculations.",
     problem: "Prospective home chefs felt intimidated by commercial software suites and lacked transparent insight into their potential earnings and order workflows.",
     observation: "Home chefs prioritize clarity over corporate jargon: they wanted to see exactly how many portions they needed to cook per week to replace their target monthly income.",
     designQuestion: "How can we design an empowering, human-centered partner web portal that transforms passionate home cooks into confident, compliant culinary entrepreneurs?",
@@ -298,7 +298,7 @@ export const WORK_CASE_STUDIES: CaseStudy[] = [
     number: "04",
     title: "AXAL Power: EV Fast-Charging Systems & CPMS",
     category: "CleanTech Hardware UI & Cloud Energy Management",
-    year: "2023 — 2025",
+    year: "2023 to 2025",
     tagline: "High-capacity DC fast-charging stations (up to 480kW) and cloud-based Charging Point Management System (CPMS) for commercial infrastructure.",
     role: "Digital Product & Systems UI Designer",
     domain: "AXAL Power B.V. (Enschede, Netherlands)",
@@ -410,7 +410,7 @@ export const WORK_CASE_STUDIES: CaseStudy[] = [
     context: "Ayurvedic pulse diagnostics (Nadi Pariksha) have traditionally required in-person radial artery palpation by seasoned Vaidyas to assess an individual's constitutional baseline (Prakriti) versus their current pathological imbalance (Vikriti). As digital health accelerated, patients sought holistic Ayurvedic care remotely, but lacked intuitive visual tools to comprehend classical terminology or evaluate biological telemetry safely from home.",
     problem: "How can we design an accessible, trustworthy digital health experience that translates nuanced Ayurvedic pulse science and Tridosha pathology into actionable patient telemetry, while equipping Ayurvedic physicians with rigorous clinical EHR tools to diagnose, prescribe, and monitor patients remotely without diluting traditional clinical integrity?",
     observation: "During contextual user research, patients felt intimidated by classical Sanskrit concepts without visual grounding. Furthermore, patients frequently confused their permanent constitutional baseline (Prakriti) with acute temporary imbalances (Vikriti), leading to misguided self-treatment. On the clinical side, doctors were relying on insecure, unencrypted messaging apps to review pulse photos and lab reports, lacking standardized digital records.",
-    designQuestion: "How might we architect a dual-sided telemedicine system that clarifies Ayurvedic treatment principles—anchored by real-time Vikriti orbital dials—while streamlining clinical documentation, longitudinal telemetry, and multidisciplinary collaboration for Ayurvedic physicians?",
+    designQuestion: "How might we architect a dual-sided telemedicine system that clarifies Ayurvedic treatment principles (anchored by real-time Vikriti orbital dials) while streamlining clinical documentation, longitudinal telemetry, and multidisciplinary collaboration for Ayurvedic physicians?",
     exploration: [
       "Designed the signature 'Vikriti' Body Balance Screen featuring three circular orbital dials: Pitta (Fire 🔥), Vata (Air/Movement 💨), and Kapha (Water/Structure 💧), paired with a 4.0 - 5.5 physiological variance index and upcoming doctor teleconsultations",
       "Mapped core Ayurvedic Chikitsa (treatment) workflows: translating doshic imbalance into personalized Ahara (dietary adjustments), Vihara (circadian Dinacharya routines), and Aushadhi (formulated herbal prescriptions like Ashwagandha, Brahmi, and Triphala)",
@@ -433,7 +433,7 @@ export const WORK_CASE_STUDIES: CaseStudy[] = [
 export const EXPERIENCE_ITEMS: ExperienceItem[] = [
   {
     id: "exp-1",
-    year: "Sep 2024 — Feb 2026",
+    year: "Sep 2024 to Feb 2026",
     role: "Project-based UI/UX Designer & Researcher",
     company: "Homemade B.V.",
     location: "Enschede, Netherlands",
@@ -447,7 +447,7 @@ export const EXPERIENCE_ITEMS: ExperienceItem[] = [
   },
   {
     id: "exp-2",
-    year: "2023 — 2025",
+    year: "2023 to 2025",
     role: "Digital Product & UI Designer",
     company: "AXAL Power B.V.",
     location: "Enschede, Netherlands",
@@ -461,7 +461,7 @@ export const EXPERIENCE_ITEMS: ExperienceItem[] = [
   },
   {
     id: "exp-3",
-    year: "2024 — 2025",
+    year: "2024 to 2025",
     role: "Master's XR Interaction Researcher",
     company: "University of Twente",
     location: "Enschede, Netherlands",

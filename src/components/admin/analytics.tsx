@@ -95,8 +95,9 @@ const ACTION_LABELS: Record<string, string> = {
 
 const TARGET_ROUTES = [
   { value: "/", label: "Homepage (/)" },
-  { value: "/work/van-raam", label: "Van Raam — Lift Me Up (/work/van-raam)" },
+  { value: "/work/van-raam", label: "Van Raam: Lift Me Up (/work/van-raam)" },
   { value: "/work/homemade", label: "Homemade (/work/homemade)" },
+  { value: "/work/universal-design-system", label: "Universal Design System (/work/universal-design-system)" },
   { value: "/work/c3ihub", label: "IIT Kanpur C3iHub (/work/c3ihub)" },
   { value: "/work/kda-tdr", label: "Kanpur Development Authority (/work/kda-tdr)" },
   { value: "/work/nadi-pulse", label: "Nadi Pulse (/work/nadi-pulse)" },
@@ -460,9 +461,9 @@ export function Analytics() {
                       )}
                     </td>
                     <td className="py-3 pr-4 text-neutral-300">{ev.path}</td>
-                    <td className="py-3 pr-4 text-[#8CA6FF]">{ev.company || "—"}</td>
+                    <td className="py-3 pr-4 text-[#8CA6FF]">{ev.company || "Direct"}</td>
                     <td className="py-3 pr-4 text-neutral-300">
-                      {ev.durationSeconds > 0 ? formatDuration(ev.durationSeconds) : "—"}
+                      {ev.durationSeconds > 0 ? formatDuration(ev.durationSeconds) : "0s"}
                     </td>
                     <td className="py-3 pr-4 text-neutral-400">{ev.referrer}</td>
                     <td className="py-3 text-neutral-400">{formatRelativeTime(ev.createdAt)}</td>

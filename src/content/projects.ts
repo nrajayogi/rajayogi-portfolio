@@ -150,14 +150,14 @@ export interface PortfolioProject {
 
 export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
   // =========================================================================
-  // 1. VAN RAAM — LIFT ME UP (Flagship #1)
+  // 1. VAN RAAM: LIFT ME UP (Flagship #1)
   // =========================================================================
   {
     slug: "van-raam",
-    name: "Van Raam — Lift Me Up",
+    name: "Van Raam: Lift Me Up",
     title: "Designing hoist assistance without taking control away from workers",
     summary:
-      "MSc Interaction Technology thesis with Van Raam prototyping three hoist initiative models in Meta Quest 3 mixed reality to keep bicycle assembly inside the ergonomic golden zone. Across 15 participants (45 condition blocks), 13 of 14 preferred worker-commanded Voice first (Friedman p < .001, W = 0.54 on ease)—while trust never differed across modes.",
+      "MSc Interaction Technology thesis with Van Raam prototyping three hoist initiative models in Meta Quest 3 mixed reality to keep bicycle assembly inside the ergonomic golden zone. Across 15 participants (45 condition blocks), 13 of 14 preferred worker-commanded Voice first (Friedman p < .001, W = 0.54 on ease), while trust never differed across modes.",
     contextLine: "University of Twente × Van Raam · MSc thesis & Quest 3 MR prototype · 2026",
     role: "MSc Researcher, Interaction Designer & Unity XR Prototyper",
     organisation: "University of Twente in collaboration with Van Raam",
@@ -176,10 +176,10 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     },
     overview: [
       "Assembly workers at Van Raam build adapted bicycles that are heavier and more customised than standard frames. Existing ceiling hoists remove the dead weight of the frame, yet they still rely on manual vertical button presses and do not help keep fasteners, cables, and brakes inside the worker's ergonomic golden zone (between knee and shoulder height). Repeatedly reaching outside that zone accumulates shoulder, neck, and lower-back strain across a shift.",
-      "Rather than building an unsafe physical autonomous hoist first, I prototyped hoist behavior in Meta Quest 3 mixed reality and ran a within-subjects Wizard-of-Oz study comparing three models of shared initiative—Voice, Nudge, and Semi-Automatic—across 15 valid participants and three assembly tasks. The study revealed a decisive separation between machine trust and perceived control: workers did not distrust autonomy, they rejected having assistance imposed rather than offered.",
+      "Rather than building an unsafe physical autonomous hoist first, I prototyped hoist behavior in Meta Quest 3 mixed reality and ran a within-subjects Wizard-of-Oz study comparing three models of shared initiative (Voice, Nudge, and Semi-Automatic) across 15 valid participants and three assembly tasks. The study revealed a decisive separation between machine trust and perceived control: workers did not distrust autonomy, they rejected having assistance imposed rather than offered.",
     ],
     verifiedOutcome:
-      "13 of 14 participants chose Voice first overall (Chi-square p < .001), rating it highest on overall ease (6.20 vs 4.40 and 4.00 / 7; Friedman p < .001, Kendall's W = 0.54) and perceived control (4.13 vs 3.07 and 2.20 / 5; p = .001, W = 0.49)—while trust in the hoist did not significantly differ across modes (p = .185).",
+      "13 of 14 participants chose Voice first overall (Chi-square p < .001), rating it highest on overall ease (6.20 vs 4.40 and 4.00 / 7; Friedman p < .001, Kendall's W = 0.54) and perceived control (4.13 vs 3.07 and 2.20 / 5; p = .001, W = 0.49), while trust in the hoist did not significantly differ across modes (p = .185).",
     comparisonModes: [
       {
         name: "Voice",
@@ -206,7 +206,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
         type: "problem",
         heading: "Reframing the design object: from HUD overlays to hoist behavior",
         paragraphs: [
-          "The project started with a conventional question: how can on-the-job AR guidance help workers assemble with a hoist more safely and comfortably? Across nine implementation iterations—split between making the worker's body legible to the system and making the hoist itself shareable—the sharper research question emerged: how should initiative be shared between worker and hoist along the tool–agent spectrum?",
+          "The project started with a conventional question: how can on-the-job AR guidance help workers assemble with a hoist more safely and comfortably? Across nine implementation iterations, split between making the worker's body legible to the system and making the hoist itself shareable, the sharper research question emerged: how should initiative be shared between worker and hoist along the tool–agent spectrum?",
           "Framing the hoist's behavior itself as the interaction object led to three testable sub-questions: which cues and modalities allow steering without leaving the task (SQ1), how timing should adapt across assembly phases (SQ2), and which design choices preserve authority when a machine takes initiative (SQ3).",
         ],
         media: [
@@ -300,7 +300,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
         type: "validation",
         heading: "Within-subjects evaluation: control separated sharply from trust",
         paragraphs: [
-          "Fifteen valid participants (UT1–UT15; two additional sessions, OL1 and OL2, were excluded as outliers after wireless network disruption prevented consistent Wizard-of-Oz operation) completed a 45-minute narrative workshop session. Every participant performed three distinct assembly tasks—Attach Battery (fine stationary work), Screw Sequence (repetitive height changes), and Cage Access (awkward 3D reaches inside the frame)—under all three modes, rotated via a three-order Latin square (45 participant-condition blocks, 9 task-runs per person).",
+          "Fifteen valid participants (UT1–UT15; two additional sessions, OL1 and OL2, were excluded as outliers after wireless network disruption prevented consistent Wizard-of-Oz operation) completed a 45-minute narrative workshop session. Every participant performed three distinct assembly tasks: Attach Battery (fine stationary work), Screw Sequence (repetitive height changes), and Cage Access (awkward 3D reaches inside the frame), under all three modes, rotated via a three-order Latin square (45 participant-condition blocks, 9 task-runs per person).",
           "Non-parametric Friedman tests (with Kendall's W effect sizes and Holm-corrected Wilcoxon signed-rank post-hocs in R) showed significant differences across 8 of 10 Form A measures, with Voice winning on ease, control, effectiveness, efficiency, and real-work acceptability. Yet two nuances reshaped the design direction: trust in the hoist did not differ significantly across modes (p = .185), and Nudge scored highest on clarity of hoist action (3.87 vs 3.73 and 2.60) because its motion previews made machine intent legible before anything moved.",
         ],
         media: [
@@ -331,13 +331,13 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
             title: "Best mode by assembly task: where shared autonomy earned acceptance (Form B, n = 14)",
             denominatorNote: "Voice led overall, yet the runner-up shifted directly with the physical demands of each task",
             caption:
-              "On fixed fine work (Attach Battery), Voice dominated (11/14). On repetitive height steps (Screw Sequence), Nudge nearly tied Voice (6/14 vs 7/14). On difficult 3D reaches inside the frame (Cage Access), Semi-Automatic rose to 5/14—showing initiative is welcomed specifically where the worker's posture is weakest.",
+              "On fixed fine work (Attach Battery), Voice dominated (11/14). On repetitive height steps (Screw Sequence), Nudge nearly tied Voice (6/14 vs 7/14). On difficult 3D reaches inside the frame (Cage Access), Semi-Automatic rose to 5/14, showing that initiative is welcomed specifically where the worker's posture is weakest.",
             bars: [
-              { label: "Attach Battery — Voice", count: 11, total: 14, valueLabel: "11 / 14", note: "Holding steady while fastening (Semi-Auto 2, Nudge 1)", emphasis: "primary" },
-              { label: "Screw Sequence — Voice", count: 7, total: 14, valueLabel: "7 / 14", note: "Repetitive vertical steps", emphasis: "primary" },
-              { label: "Screw Sequence — Nudge", count: 6, total: 14, valueLabel: "6 / 14", note: "Predictable height shifts suited suggest-and-approve (Semi-Auto 1)", emphasis: "neutral" },
-              { label: "Cage Access — Voice", count: 7, total: 14, valueLabel: "7 / 14", note: "Hard 3D reaches inside the frame", emphasis: "primary" },
-              { label: "Cage Access — Semi-Automatic", count: 5, total: 14, valueLabel: "5 / 14", note: "Strongest showing where 3D positioning was hardest to verbalise (Nudge 2)", emphasis: "neutral" },
+              { label: "Attach Battery: Voice", count: 11, total: 14, valueLabel: "11 / 14", note: "Holding steady while fastening (Semi-Auto 2, Nudge 1)", emphasis: "primary" },
+              { label: "Screw Sequence: Voice", count: 7, total: 14, valueLabel: "7 / 14", note: "Repetitive vertical steps", emphasis: "primary" },
+              { label: "Screw Sequence: Nudge", count: 6, total: 14, valueLabel: "6 / 14", note: "Predictable height shifts suited suggest-and-approve (Semi-Auto 1)", emphasis: "neutral" },
+              { label: "Cage Access: Voice", count: 7, total: 14, valueLabel: "7 / 14", note: "Hard 3D reaches inside the frame", emphasis: "primary" },
+              { label: "Cage Access: Semi-Automatic", count: 5, total: 14, valueLabel: "5 / 14", note: "Strongest showing where 3D positioning was hardest to verbalise (Nudge 2)", emphasis: "neutral" },
             ],
           },
         ],
@@ -379,7 +379,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
               decision: "Clarity of hoist action (1–5)",
               implementation: "3.73  ·  3.87  ·  2.60",
               evidence: "χ² = 8.35, p = .015, W = 0.28",
-              metric: "Nudge scored highest—pre-motion previews measurably improved legibility",
+              metric: "Nudge scored highest; pre-motion previews measurably improved legibility",
             },
             {
               decision: "Trust in hoist (1–5, n = 14)",
@@ -404,10 +404,10 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
             category: "Task-phase awareness",
             severity: "High",
             implication:
-              "Tie higher initiative to phase-aware context—staying completely steady during fastening while offering assistance during severe reaches like Cage Access.",
+              "Tie higher initiative to phase-aware context, staying completely steady during fastening while offering assistance during severe reaches like Cage Access.",
           },
           {
-            quote: "Showing what it will do before it does it — felt as though it had their physical safety interest at heart.",
+            quote: "Showing what it will do before it does it; felt as though it had their physical safety interest at heart.",
             category: "Nudge preview legibility & care",
             severity: "Medium",
             implication:
@@ -427,8 +427,8 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
         type: "reflection",
         heading: "Design direction, methodological limits, and next validation",
         paragraphs: [
-          "The central insight of the thesis is not a verdict against autonomy—it is a map of where autonomy belongs. Because trust stayed flat while perceived control varied dramatically, an industrial hoist does not earn adoption by acting smarter in isolation; it earns adoption by offering its competence rather than imposing it.",
-          "Because the study ran in simulated XR with a Wizard-of-Oz operator, its findings apply directly to interaction behavior—initiative, timing, legibility, and control—rather than hardware reliability or certified workplace injury reduction. Wizard-of-Oz gave Voice ideal recognition without factory noise, PPE, or shift-long vocal fatigue; XR did not reproduce real bicycle frame inertia or multi-hour musculoskeletal load; the 3-order Latin square leaves a small carryover residual; and the non-significant trust test indicates no detected difference at n = 14 rather than proven equality.",
+          "The central insight of the thesis is not a verdict against autonomy; it is a map of where autonomy belongs. Because trust stayed flat while perceived control varied dramatically, an industrial hoist does not earn adoption by acting smarter in isolation; it earns adoption by offering its competence rather than imposing it.",
+          "Because the study ran in simulated XR with a Wizard-of-Oz operator, its findings apply directly to interaction behavior (initiative, timing, legibility, and control) rather than hardware reliability or certified workplace injury reduction. Wizard-of-Oz gave Voice ideal recognition without factory noise, PPE, or shift-long vocal fatigue; XR did not reproduce real bicycle frame inertia or multi-hour musculoskeletal load; the 3-order Latin square leaves a small carryover residual; and the non-significant trust test indicates no detected difference at n = 14 rather than proven equality.",
         ],
         principles: [
           {
@@ -458,7 +458,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
   },
 
   // =========================================================================
-  // 2. HOMEMADE — CONSUMER PRODUCT & SUSTAINABLE PICKUP (Flagship #2)
+  // 2. HOMEMADE: CONSUMER PRODUCT & SUSTAINABLE PICKUP (Flagship #2)
   // =========================================================================
   {
     slug: "homemade",
@@ -467,7 +467,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     summary:
       "Research-backed pickup incentive system, Figma consumer flows, and offline-first React Native prototype for Homemade B.V. Grounded in dark-pattern policy and habit research; evaluated across three moderated group usability sessions (N = 3, 9 attendees).",
     contextLine: "Homemade B.V., Enschede · UX research, systems design & React Native · Sep 2024 – Feb 2026",
-    role: "Interaction Technology Intern — UX research, systems design & React Native prototype",
+    role: "Interaction Technology Intern (UX research, systems design & React Native prototype)",
     organisation: "Homemade B.V., Enschede (MSc Interaction Technology internship)",
     period: "September 2024 – February 2026",
     status: "Figma flows, functional React Native prototype, and moderated group usability study",
@@ -484,7 +484,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     },
     overview: [
       "At Homemade, local home chefs cook, package, and frequently deliver their own meals. Every delivery takes time directly away from the kitchen, limiting how many orders a chef can fulfil in a day. Rather than treating the brief as a generic discount campaign, I framed the design problem around giving time back to chefs through a transparent, chef- and profit-neutral pickup incentive system.",
-      "During my MSc Interaction Technology internship (focused study Nov 2025 – Feb 2026 alongside broader platform work), I translated behavioral research and dark-pattern policy safeguards into Figma ordering flows, an offline-first React Native and Expo prototype, an AI assistant with strict privacy guardrails, and a moderated group usability evaluation—while aligning cross-platform UI patterns with Homemade's chef onboarding websites.",
+      "During my MSc Interaction Technology internship (focused study Nov 2025 – Feb 2026 alongside broader platform work), I translated behavioral research and dark-pattern policy safeguards into Figma ordering flows, an offline-first React Native and Expo prototype, an AI assistant with strict privacy guardrails, and a moderated group usability evaluation, while aligning cross-platform UI patterns with Homemade's chef onboarding websites.",
     ],
     verifiedOutcome:
       "Across moderated group evaluation (N = 3 sessions; 9 attendees), incentivised scenario pickup selection rose from 1/7 (14.3%) at baseline to 37/42 (88.1%) across six structured scenarios (Fisher exact p = 0.000208, indicative repeated-measures evidence), while task testing exposed checkout coupon transparency and Squads comprehension as critical trust gates.",
@@ -514,7 +514,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
         type: "problem",
         heading: "Reframing pickup around chef capacity, safety, and trust",
         paragraphs: [
-          "Homemade's chef-centric model keeps meals personal and affordable, but self-delivery creates a hard capacity bottleneck. Using Homemade's internal incentive specification (van der Laan, 2023), the conservative operational baseline models roughly 6 minutes of delivery time saved per kilometre at €20/h chef earnings—approximately €2 saved per kilometre. Treating rewards as a bounded micro-contract rather than a silent subsidy ensured incentives stayed explainable in euros and financially sustainable.",
+          "Homemade's chef-centric model keeps meals personal and affordable, but self-delivery creates a hard capacity bottleneck. Using Homemade's internal incentive specification (van der Laan, 2023), the conservative operational baseline models roughly 6 minutes of delivery time saved per kilometre at €20/h chef earnings, or approximately €2 saved per kilometre. Treating rewards as a bounded micro-contract rather than a silent subsidy ensured incentives stayed explainable in euros and financially sustainable.",
           "Because prepared food sits under Dutch NVWA registration and EU food hygiene regulations, behavioral nudges could never encourage rushing collection or unsafe holding times. Pickup had to remain an attractive option with clear timing rather than a moral obligation that shames customers who genuinely need delivery. Alongside the consumer app, I aligned interface patterns across Homemade's chef onboarding web platforms (homemadechefs.com and the Private Chef web app) so visual consistency reinforced platform trust.",
         ],
         media: [
@@ -611,8 +611,8 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
         type: "validation",
         heading: "Moderated group testing: what actually broke user trust",
         paragraphs: [
-          "To stress-test comprehension, fairness, and checkout behavior before full rollout, I ran three moderated group usability sessions (Matilda, Pod 2, and Pod C; 9 attendees out of roughly 25 invited app users) combining individual tasks—finding rewards, interpreting balances, claiming coupons, applying a discount in cart, and exploring Squads—with structured scenario choices, physical dot-voting barrier cards, and transcribed group discussion.",
-          "The sessions revealed a decisive gap between discoverability and comprehension. Every group located the Rewards area effortlessly (3/3), yet trust collapsed the moment coupon eligibility or final payable totals looked inconsistent at checkout (only 1/3 completed cart application without confusion). Stacking points, steps, CO2 estimates, daily streaks, and unexplained Squads on the same screen created conceptual overload—confirming that calmer, clearer value rules beat heavier gamification.",
+          "To stress-test comprehension, fairness, and checkout behavior before full rollout, I ran three moderated group usability sessions (Matilda, Pod 2, and Pod C; 9 attendees out of roughly 25 invited app users) combining individual tasks (finding rewards, interpreting balances, claiming coupons, applying a discount in cart, and exploring Squads) with structured scenario choices, physical dot-voting barrier cards, and transcribed group discussion.",
+          "The sessions revealed a decisive gap between discoverability and comprehension. Every group located the Rewards area effortlessly (3/3), yet trust collapsed the moment coupon eligibility or final payable totals looked inconsistent at checkout (only 1/3 completed cart application without confusion). Stacking points, steps, CO2 estimates, daily streaks, and unexplained Squads on the same screen created conceptual overload, confirming that calmer, clearer value rules beat heavier gamification.",
         ],
         charts: [
           {
@@ -633,7 +633,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
             title: "Self-reported pickup barriers from physical dot-voting (32 total votes)",
             denominatorNote: "Participants distributed physical dots across barrier cards during group workshops",
             caption:
-              "Weather (31%), unclear pickup deadlines (19%), and distance (16%) dominated over reward size—proving incentives cannot compensate for pickup uncertainty.",
+              "Weather (31%), unclear pickup deadlines (19%), and distance (16%) dominated over reward size, proving that incentives cannot compensate for pickup uncertainty.",
             bars: [
               { label: "Weather", count: 10, total: 32, valueLabel: "10 dots (31%)", note: "Rain or snow; >10 min defaults to delivery" },
               { label: "Unclear pickup steps", count: 6, total: 32, valueLabel: "6 dots (19%)", note: "No definite collection deadline" },
@@ -650,7 +650,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
               "Indicative repeated-measures comparison (+73.8 percentage points; Fisher exact p = 0.000208; 95% Wilson CI 2.6–51.3% baseline vs 75.0–94.8% pooled). Increasing pickup time to 10 min dropped selection to 5/7 (71.4%) even at 800 RP, whereas 6 min + 400 RP reached 7/7 (100%).",
             bars: [
               {
-                label: "Round 1 — Baseline preference",
+                label: "Round 1: Baseline preference",
                 count: 1,
                 total: 7,
                 valueLabel: "1 / 7 (14.3%)",
@@ -658,7 +658,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
                 emphasis: "neutral",
               },
               {
-                label: "Round 4 — All incentivised scenarios (pooled)",
+                label: "Round 4: All incentivised scenarios (pooled)",
                 count: 37,
                 total: 42,
                 valueLabel: "37 / 42 (88.1%)",
@@ -719,7 +719,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
             category: "Pickup timing certainty",
             severity: "Medium",
             implication:
-              "Display an explicit pickup timing contract—order-ready estimate, collection window, and late-pickup guidance—before users commit to self-pickup.",
+              "Display an explicit pickup timing contract (order-ready estimate, collection window, and late-pickup guidance) before users commit to self-pickup.",
           },
         ],
         media: [
@@ -727,7 +727,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
             src: "/images/homemade/homemade-squad-screen.png",
             alt: "Homemade mobile Rewards Program Squads tab displaying a Squad Weekly Goal progress bar and active group options.",
             caption:
-              "Squads prototype screen tested in group workshops. While zero participants rejected the idea of Squads in dot-voting, 0/3 groups understood its rules without explanation—directly shaping the onboarding and weekly-goal redesign implications.",
+              "Squads prototype screen tested in group workshops. While zero participants rejected the idea of Squads in dot-voting, 0/3 groups understood its rules without explanation, which directly shaped the onboarding and weekly-goal redesign implications.",
             width: 1530,
             height: 1122,
             surface: "light",
@@ -783,11 +783,481 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
         },
       },
     ],
-    relatedProjects: ["van-raam", "c3ihub"],
+    relatedProjects: ["universal-design-system", "van-raam"],
   },
 
   // =========================================================================
-  // 3. IIT KANPUR C3iHub — CYBERSECURITY COLLECTION (Flagship #3)
+  // 3. UNIVERSAL DESIGN SYSTEM: v0.1 LO-FI FOUNDATION (Flagship #3)
+  // =========================================================================
+  {
+    slug: "universal-design-system",
+    name: "Universal Design System",
+    title: "A grayscale Figma foundation built to accelerate product design across domains",
+    summary:
+      "Self-initiated v0.1 low-fidelity design system engineered in Figma with three-tier variables, orthogonal theme/density/viewport modes, 650 component families, 19 reusable workflows, and 30 Desktop + Mobile page templates, built so product teams can validate structure early and compress feature-to-prototype turnaround.",
+    contextLine: "Self-initiated systems architecture · Figma Variables, Slots & Auto Layout · v0.1 Lo-Fi",
+    role: "Design Systems Architect & Product Designer",
+    organisation: "Independent systems library (Figma)",
+    period: "2026 (v0.1 Lo-Fi)",
+    status: "Active v0.1 library (16 populated specification pages; playground & changelog shells staged)",
+    featuredTier: "flagship",
+    hero: {
+      src: "/images/design-system/uds-hero-showcase.webp",
+      alt: "Three authentic boards exported from Universal Design System v0.1 in Figma: a linked Operations analytics dashboard with KPI cards, grayscale multi-series charts, and sortable data table on the left; a Lo-Fi Light and Dark button state matrix top right; and a six-panel semantic mode demonstration combining Light and Dark themes across Compact, Comfortable, and Spacious densities bottom right.",
+      caption:
+        "Universal Design System v0.1 in practice: linked dashboard composition, full interactive state matrices in Light and Dark themes, and three-axis semantic modes sharing one component architecture.",
+      width: 1680,
+      height: 933,
+      surface: "paper",
+      layout: "wide",
+    },
+    overview: [
+      "Universal Design System (v0.1 · Lo-Fi) is a grayscale Figma foundation I architected for mobile apps, responsive websites, SaaS platforms, enterprise software, dashboards, AI workspaces, and commerce. Across 16 populated specification pages, it separates structural UX architecture (hierarchy, state completeness, accessibility, and responsive behavior) from premature visual styling so teams can align on product logic before investing in high-fidelity branding or engineering sprints.",
+      "Rather than a flat wireframe stencil kit that has to be redrawn once approved, every screen is composed from native Figma Variables, three-tier tokens (Primitives, Semantic, Component), Auto Layout, linked instances, and configurable slots. When a company adopts the base library, brand colors, typography, and radii rebind at the token layer while all 650 component families and 30 responsive page templates inherit the change intact.",
+    ],
+    verifiedOutcome:
+      "Verified Figma file inventory: 16 populated specification pages, 650 unique component families (99 multi-variant sets + 551 standalone components; 910 component symbols total), 2,229 linked instances, 643 configurable slots, 155 categorized Lucide icons, 19 reusable UX workflows, and 30 Desktop + Mobile page templates.",
+    links: [
+      {
+        label: "Open Figma design system",
+        href: "https://www.figma.com/design/GNLVpOsKWXc8vqlrknwYGW/Universal-Design-System-%7C-v0.1-%7C-Lo-Fi",
+        external: true,
+        trackAction: "EXTERNAL_LINK",
+      },
+    ],
+    sections: [
+      {
+        id: "why-grayscale-first",
+        type: "problem",
+        heading: "Why structure comes before brand styling",
+        paragraphs: [
+          "Early-stage product reviews frequently derail over subjective styling (colors, shadows, and decorative treatments) before stakeholders agree on information hierarchy, edge cases, or task flows. Conversely, throwing together unlinked flat wireframes creates a second tax: once a flow is validated, designers must rebuild every component, state, and responsive breakpoint from zero in high fidelity.",
+          "I designed Universal Design System v0.1 to bridge both gaps. Starting deliberately in grayscale forces every component to communicate hierarchy through typography, spacing, borders, icons, and explicit written labels, ensuring accessibility and structural clarity hold before color is ever introduced. Because those grayscale masters already run on semantic variables and Auto Layout, moving from validated Lo-Fi wireframes into a company's branded Hi-Fi system becomes a controlled token extension rather than a rewrite.",
+        ],
+        decision: {
+          constraint:
+            "A single reusable base system had to serve wildly different product domains, from enterprise tables and Kanban boards to commerce checkout and AI assistants, without carrying brand assumptions that lock it to one client.",
+          evidence:
+            "Auditing recurring delivery bottlenecks across enterprise, civic, consumer, and healthcare engagements showed that 60–75% of early sprint time was spent rebuilding identical form states, navigation shells, modals, tables, and responsive frames.",
+          decision:
+            "Build a monochrome, variable-driven Figma library governed by six operating principles, strict slash-path naming conventions, and a three-step Inspect → Assemble → Test workflow.",
+          outcome:
+            "Produced a reusable 16-page specification foundation that allows teams to assemble responsive, state-complete product flows immediately and re-theme cleanly into brand Hi-Fi.",
+        },
+        principles: [
+          {
+            title: "Structure before styling",
+            rule: "Start in grayscale. Communicate hierarchy, grouping, and interactive states through layout, weight, spacing, and explicit text labels.",
+            grounding:
+              "Prevents stakeholder reviews from stalling on aesthetic preferences before UX flows and edge cases are verified.",
+          },
+          {
+            title: "Build with native assets",
+            rule: "Use Figma Variables, native styles, Auto Layout, component sets, and linked instances with consistent layer names across variants.",
+            grounding:
+              "Keeps overrides intact during variant switches and ensures downstream screens update automatically when a master improves.",
+          },
+          {
+            title: "Give every token a purpose",
+            rule: "Define primitive scales, alias semantic roles to primitives, and introduce component tokens only where a control requires independent tuning.",
+            grounding:
+              "Allows company rebranding by rebinding brand, status, and typography aliases without touching individual components.",
+          },
+          {
+            title: "Keep customization predictable",
+            rule: "Expose text properties for copy, booleans for optional parts, instance swaps for interchangeable icons, and slots for flexible content.",
+            grounding:
+              "Eliminates variant explosion while giving product designers safe, self-documenting controls inside every instance.",
+          },
+          {
+            title: "Design for change",
+            rule: "Support flexible sizing, text wrapping, localization, visible focus order, target sizes, and non-color status cues by default.",
+            grounding:
+              "Catches accessibility, narrow-viewport, and long-copy defects in Lo-Fi, when fixes take minutes instead of sprint cycles.",
+          },
+          {
+            title: "Separate reusable layers",
+            rule: "Keep foundations, components, patterns, and page templates strictly separated, composing higher-level templates only from linked instances.",
+            grounding:
+              "Makes the library maintainable across multi-designer teams and mirrors clean frontend component architecture.",
+          },
+        ],
+        media: [
+          {
+            src: "/images/design-system/uds-cover-guide.webp",
+            alt: "Universal Design System v0.1 Cover and operating guide exported from Figma, showing the three-step Getting started workflow (Inspect first, Assemble with instances, Test before release), six Design principles, and six Naming conventions.",
+            caption:
+              "Page 00 (Cover & Getting Started): the operating workflow, six design principles, and variable/component naming conventions embedded directly inside the Figma file.",
+            width: 1260,
+            height: 1268,
+            surface: "paper",
+            layout: "standard",
+          },
+        ],
+      },
+      {
+        id: "token-and-mode-architecture",
+        type: "informationArchitecture",
+        heading: "Three-tier tokens and three orthogonal modes",
+        paragraphs: [
+          "The foundation layer is structured as a three-tier variable pipeline using CSS-ready naming (--uds-*). Tier 1 Primitives define a 12-step neutral ramp (neutral/000 through neutral/950), transparent black and white overlay scrims (10%–80%), spacing, corner radii, border widths, typography primitives (Rosario for expressive headings paired with Inter for UI legibility), six reference viewport grids (375 px Mobile through 1920 px Desktop Large), and motion scales.",
+          "Crucially, brand and semantic color hooks (brand, success, warning, error, information, and accent) exist as independent primitive groups aliased to grayscale in v0.1. Tier 2 Semantic Foundations then combine three independent Figma Variable mode axes on any frame: Theme (Lo-Fi Light / Lo-Fi Dark, structured to scale to Brand Light / Brand Dark), Density (Compact / Comfortable / Spacious), and Responsive Layout (Mobile 375 px · 4 cols, Tablet 768 px · 8 cols, Desktop 1440 px · 12 cols). One shared component inherits all three axes simultaneously.",
+        ],
+        formula: {
+          title: "Three-tier Figma variable aliasing & brand handoff pipeline",
+          lines: [
+            "Tier 1 · Primitives      --uds-neutral-000..950 | brand/100·500·800 | success|warning|error|information|accent/* | space/* | radius/*",
+            "Tier 2 · Semantic Modes  Theme (Lo-Fi Light | Dark -> Brand Light | Dark) × Density (Compact | Comfortable | Spacious) × Layout (Mobile | Tablet | Desktop)",
+            "Tier 3 · Component       button/min-height | button/padding-inline | form/size (S | M | L | Touch 48 px) | focus-ring (2 px stroke + 2 px gap)",
+            "Company Theme Swap       Rebind Tier 1 brand, status & typography values -> instant visual skin across 650 component families & 30 page templates",
+          ],
+          note: "Verified directly from Figma Variable definitions inside 01 Foundations & Design Tokens and Semantic foundations · Modes. CSS-aligned token paths allow direct mapping to design-token JSON and Tailwind or CSS custom properties during engineering handoff.",
+        },
+        media: [
+          {
+            src: "/images/design-system/uds-semantic-modes.webp",
+            alt: "Semantic foundations board from Figma showing one Account settings component rendered across six combinations of Lo-Fi Light and Lo-Fi Dark themes with Compact, Comfortable, and Spacious densities, plus Mobile (375 px / 4 columns), Tablet (768 px / 8 columns), and Desktop (1440 px / 12 columns) responsive references.",
+            caption:
+              "Semantic foundations · Modes: one shared component adapting across two themes and three densities simultaneously, paired with bound responsive viewport references.",
+            width: 1512,
+            height: 1474,
+            surface: "paper",
+            layout: "standard",
+          },
+          {
+            src: "/images/design-system/uds-typography-scale.webp",
+            alt: "Responsive typography hierarchy board from Figma comparing Display/XL through Heading/H6 sizes and line heights across Mobile, Tablet, and Desktop variable modes.",
+            caption:
+              "Page 02 (Typography): native styles driven by responsive layout variable modes across Mobile (Display/XL 40/48), Tablet (56/72), and Desktop (64/80).",
+            width: 1260,
+            height: 942,
+            surface: "paper",
+            layout: "detail",
+          },
+          {
+            src: "/images/design-system/uds-layout-grid.webp",
+            alt: "Primitives Layout board from Figma defining six reference breakpoints from Mobile 375 px (4 columns) and Mobile Large 430 px through Tablet 768 px (8 columns), Laptop 1024 px, Desktop 1440 px, and Desktop Large 1920 px (12 columns).",
+            caption:
+              "Page 01 (Primitives / Layout): six bound reference viewports specifying column count, edge margins, gutters, and container widths from 375 px to 1920 px.",
+            width: 1680,
+            height: 1240,
+            surface: "paper",
+            layout: "detail",
+          },
+        ],
+      },
+      {
+        id: "component-and-pattern-inventory",
+        type: "exploration",
+        heading: "Accessible components, slots, and multi-domain depth",
+        paragraphs: [
+          "Across pages 03 through 15, the library covers the full surface area of modern digital products, not just basic buttons and inputs, but complex domain modules that normally force teams to invent ad-hoc UI mid-sprint. Every interactive control documents complete states (Default, Hover, Pressed, Focused, Selected, Disabled, plus Error, Warning, Success, Read-only, and Loading on form controls) and ships with accessibility baked directly into the Lo-Fi layer: a 2 px-gap visible focus ring, written status labels paired with icons rather than color alone, grayscale-safe chart encodings using dashed strokes and open/solid markers, persistent input labels, and a dedicated 48 px Touch size mode.",
+          "Higher-level compositions leverage 643 Figma slots across cards, overlays, data displays, layouts, and page templates so designers can swap domain content cleanly without detaching master instances.",
+        ],
+        matrix: {
+          title: "Verified Figma architecture across all 16 populated specification pages",
+          columns: ["System layer (Pages)", "Verified asset count", "Key interaction & a11y patterns", "Product surfaces supported"],
+          rows: [
+            {
+              decision: "Foundations & Type (00–02)",
+              implementation: "3-tier --uds-* variables, 6 breakpoints, responsive type scale, operating guide",
+              evidence: "Light/Dark themes, Compact/Comfortable/Spacious density, localization guidance",
+              metric: "Global design governance & brand token handoff",
+            },
+            {
+              decision: "Icons, Actions & Forms (03–05)",
+              implementation: "155 Lucide icons (19 categories), 152 button & form symbols across 22 sets",
+              evidence: "4 button emphases × 6 states, 10 input states, S/M/L + 48 px Touch targets",
+              metric: "Onboarding, auth, complex multi-step forms, mobile touch flows",
+            },
+            {
+              decision: "Navigation, Cards & Time (06–08)",
+              implementation: "205 symbols across 37 component sets; 312 card/content slots",
+              evidence: "Collapsible sidebars, tabs, wizards, booking calendars, time-slot pickers",
+              metric: "Web & mobile shells, content feeds, appointment & reservation systems",
+            },
+            {
+              decision: "Data, Feedback & Overlays (09–11)",
+              implementation: "170 symbols across 18 sets; tables, grayscale charts, alerts, modals",
+              evidence: "Dashed/marker chart encodings, skeleton loaders, interactive modal prototypes",
+              metric: "Analytics dashboards, admin consoles, operational monitoring tools",
+            },
+            {
+              decision: "Social & Advanced Domains (12–13)",
+              implementation: "162 symbols across 17 sets covering 7 specialized product domains",
+              evidence: "Kanban & Gantt bars, file trees, commerce, maps, media, AI tool status, security",
+              metric: "Project tools, AI copilots, marketplaces, file managers, B2B admin",
+            },
+            {
+              decision: "Layouts, Workflows & Templates (14–15)",
+              implementation: "23 structural layouts, 19 reusable UX workflows, 30 Desktop + Mobile templates",
+              evidence: "Interaction, Accessibility & Responsive specs on every template; 186 template slots",
+              metric: "End-to-end MVP architecture & rapid stakeholder prototyping",
+            },
+          ],
+          caption:
+            "Exact counts verified programmatically from the Figma document XML (pages 00–15 populated; pages 16 Playground & Testing and 17 Documentation & Changelog reserved as release-workflow shells).",
+        },
+        media: [
+          {
+            src: "/images/design-system/uds-buttons-states.webp",
+            alt: "Buttons and actions state matrix from Figma displaying Primary, Secondary, Tertiary, and Destructive buttons across Default, Hover, Pressed, Focused, Selected, and Disabled states in both Lo-Fi Light and Lo-Fi Dark themes.",
+            caption:
+              "Page 04 (Buttons & Actions): four emphases across six interactive states in Light and Dark themes, inheriting color and density modes from one shared component set.",
+            width: 1100,
+            height: 854,
+            surface: "paper",
+            layout: "detail",
+          },
+          {
+            src: "/images/design-system/uds-inputs-controls.webp",
+            alt: "Inputs and form controls board from Figma showing Default, Hover, Focused, Filled, Disabled, Read-only, Error, Warning, Success, and Loading states plus S, M, L, and 48 px Touch sizing.",
+            caption:
+              "Page 05 (Inputs & Form Controls): ten documented field states with icon-plus-text validation alongside S, M, L, and 48 px Touch sizing modes.",
+            width: 1160,
+            height: 1164,
+            surface: "paper",
+            layout: "detail",
+          },
+          {
+            src: "/images/design-system/uds-analytics-dashboard.webp",
+            alt: "Linked Operations analytics dashboard composed entirely from Universal Design System instances: workspace sidebar, top search bar, three KPI summary cards, Multi-series Line Chart with solid and dashed series, Grouped Bar Chart with filled and outlined marks, and sortable/filterable Records table.",
+            caption:
+              "Page 09 (Data Display & Visualization): an end-to-end Operations analytics composition built purely from linked navigation, KPI, grayscale-safe chart, and table instances.",
+            width: 1630,
+            height: 1380,
+            surface: "paper",
+            layout: "standard",
+          },
+        ],
+      },
+      {
+        id: "company-value-and-use-cases",
+        type: "context",
+        heading: "How this benefits a company across any product use case",
+        paragraphs: [
+          "Most design portfolios show finished screens without showing the operational infrastructure that makes a design team fast and consistent after day one. Bringing a pre-engineered, brand-agnostic foundation into a company shifts how design collaborates with product management and engineering: instead of spending the first two weeks of a project constructing basic controls and debating visual polish prematurely, teams can move straight into domain workflows, usability testing, and edge-case resolution.",
+          "Because the library spans 30 Desktop + Mobile page templates and 19 reusable workflows, ranging from authentication, multi-step onboarding, and e-commerce checkout to data management tables, booking calendars, and human-in-the-loop AI chat, it adapts cleanly across startups, B2B SaaS teams, multi-brand agencies, and enterprise product organizations.",
+        ],
+        principles: [
+          {
+            title: "Faster discovery-to-validation cycles",
+            rule: "Test information architecture, task flows, and edge cases with real users days into a sprint rather than weeks later.",
+            grounding:
+              "Stakeholders react to working responsive structure without getting distracted by brand color or visual polish debates.",
+          },
+          {
+            title: "White-label brand adaptability",
+            rule: "Adopt any company's visual identity by rebinding Tier 1 brand, status, typography, and radius variables once while preserving all 650 component families.",
+            grounding:
+              "Avoids throwing away validated Lo-Fi work or maintaining fragmented wireframe kits across product squads.",
+          },
+          {
+            title: "Coverage for complex modern workflows",
+            rule: "Start from ready-made shells for analytics, Kanban/Gantt management, booking, commerce checkout, permissions, and AI approval flows.",
+            grounding:
+              "Eliminates blank-canvas friction on high-complexity screens that usually consume disproportionate design hours.",
+          },
+          {
+            title: "Accessibility and edge-case hygiene up front",
+            rule: "Every template pairs Desktop and Mobile layouts with explicit Interaction, Accessibility, and Responsive specifications plus loading, empty, and error states.",
+            grounding:
+              "Prevents late-stage QA rework and reduces ambiguous edge cases during engineering sprint planning.",
+          },
+          {
+            title: "Engineering-ready mental model",
+            rule: "CSS-aligned --uds-* token names, predictable component props (text, boolean, instance swap, slots), and Auto Layout mirror React and Tailwind architecture.",
+            grounding:
+              "Shortens design-to-code translation and makes it straightforward to graduate tokens into production CSS/JSON.",
+          },
+        ],
+        matrix: {
+          title: "Applying Universal Design System across five product use cases",
+          columns: ["Company use case", "System assets reused immediately", "Adaptation required", "Strategic value to the team"],
+          rows: [
+            {
+              decision: "0→1 Startup MVP & validation",
+              implementation: "Login, Registration, Onboarding, Home Dashboard, Pricing, Marketing Landing + 19 workflows",
+              evidence: "Populate domain copy, swap product metrics/slots, wire prototype flows",
+              metric: "Validate investor narrative & test with early users in days instead of weeks",
+            },
+            {
+              decision: "B2B SaaS & enterprise workflows",
+              implementation: "Analytics & Admin Dashboards, Data Tables, Project Board, Permissions, Multi-step Forms, Compact mode",
+              evidence: "Configure domain columns, role permissions, bulk actions & data density",
+              metric: "Consistent high-density tables & predictable keyboard/accessibility patterns",
+            },
+            {
+              decision: "AI copilots & agentic workspaces",
+              implementation: "AI Chat Interface template, Citation cards, Model picker, Tool Execution Status, Human approval gate",
+              evidence: "Tailor prompt scaffolds, tool queue states & domain approval safeguards",
+              metric: "Responsible transparency, source grounding & human-in-the-loop control out of the box",
+            },
+            {
+              decision: "Commerce & booking platforms",
+              implementation: "Product Listing, Details, Cart, Checkout, Order Confirmation, Booking Calendar & Time Slots",
+              evidence: "Adapt catalog attributes, payment methods, shipping/timezone rules & mobile checkout",
+              metric: "Friction-checked conversion flows with accessible validation & mobile reflow",
+            },
+            {
+              decision: "Multi-brand design ops & agencies",
+              implementation: "3-tier --uds-* variables, Light/Dark modes, 3 densities, 6 breakpoints, 650 shared component families",
+              evidence: "Create Brand Light / Brand Dark variable modes and bind client type & color tokens",
+              metric: "One maintained structural backbone powering multiple branded client systems",
+            },
+          ],
+          caption:
+            "Every asset listed in column two exists natively inside pages 01–15 of the audited Figma file.",
+        },
+        media: [
+          {
+            src: "/images/design-system/uds-template-ai-chat.webp",
+            alt: "Page Template 23 (AI chat interface) exported from Figma showing Desktop and Mobile adaptations side by side with Interaction, Accessibility, and Responsive specifications, an AI-generated review banner, grounded source citation card, auto-expanding prompt input, response model selector, queued tool status, and human-in-the-loop Approve/Reject confirmation.",
+            caption:
+              "Template 23 (AI chat interface): Desktop and Mobile adaptations combining transparency banners, source citations, queued tool execution status, and an explicit human approval gate.",
+            width: 1680,
+            height: 1449,
+            surface: "paper",
+            layout: "wide",
+          },
+          {
+            src: "/images/design-system/uds-template-checkout.webp",
+            alt: "Page Template 18 (Checkout) exported from Figma displaying Desktop two-column layout and Mobile stacked adaptation with persistent field labels, payment method selection, transaction summary, and discount code entry.",
+            caption:
+              "Template 18 (Checkout): Desktop and Mobile adaptations demonstrating persistent form labels, validation structure, and responsive order-summary reflow.",
+            width: 1680,
+            height: 1112,
+            surface: "paper",
+            layout: "wide",
+          },
+        ],
+      },
+      {
+        id: "turnaround-time-model",
+        type: "validation",
+        heading: "Indicative turnaround time with the base system in place",
+        paragraphs: [
+          "A practical question any hiring manager, founder, or product lead asks is: how much faster can we actually ship when this base system is already built? Rather than claiming artificial speed guarantees, the model below lays out transparent, indicative planning ranges for a single product designer working from aligned requirements, comparing blank-canvas creation against assembling on top of Universal Design System v0.1.",
+          "The time savings come from eliminating repetitive mechanical setup (drawing form states, wiring focus rings, setting up 375 px / 768 px / 1440 px grids, building tables and overlays from scratch), NOT from cutting corners on product thinking. That reclaimed time goes directly into deeper problem framing, edge-case coverage, usability testing, and tighter collaboration with engineering. Actual delivery time always scales with requirement clarity, domain complexity, copy readiness, and stakeholder review turnaround.",
+        ],
+        charts: [
+          {
+            title: "Indicative working days: Universal Design System v0.1 ready vs. starting from scratch",
+            denominatorNote:
+              "Planning estimates in working days for one designer once scope and requirements are aligned (scale: 0–15 working days). Cobalt bars reflect working on top of UDS v0.1; neutral bars reflect building equivalent responsive structure from a blank canvas.",
+            bars: [
+              {
+                label: "Single feature flow (3–5 responsive screens), with UDS v0.1",
+                note: "Compose from existing controls, slots & workflow modules",
+                count: 1,
+                total: 15,
+                valueLabel: "0.5 – 1 day",
+                emphasis: "primary",
+              },
+              {
+                label: "Single feature flow (3–5 responsive screens), from scratch",
+                note: "Create primitives, states, validation & mobile frames first",
+                count: 3.5,
+                total: 15,
+                valueLabel: "2 – 4 days",
+                emphasis: "neutral",
+              },
+              {
+                label: "Testable Lo-Fi prototype (10–15 screens), with UDS v0.1",
+                note: "Assemble Desktop + Mobile flows from page templates & linked states",
+                count: 2.5,
+                total: 15,
+                valueLabel: "2 – 3 days",
+                emphasis: "primary",
+              },
+              {
+                label: "Testable Lo-Fi prototype (10–15 screens), from scratch",
+                note: "Author navigation shells, forms, dialogs & responsive variants",
+                count: 7.5,
+                total: 15,
+                valueLabel: "6 – 9 days",
+                emphasis: "neutral",
+              },
+              {
+                label: "Multi-module SaaS / MVP architecture (20–30 screens), with UDS v0.1",
+                note: "Combine dashboard, data table, settings & auth templates",
+                count: 5,
+                total: 15,
+                valueLabel: "4 – 6 days",
+                emphasis: "primary",
+              },
+              {
+                label: "Multi-module SaaS / MVP architecture (20–30 screens), from scratch",
+                note: "Establish token foundation, component library & full responsive views",
+                count: 13.5,
+                total: 15,
+                valueLabel: "12 – 15+ days",
+                emphasis: "neutral",
+              },
+            ],
+            caption:
+              "Indicative planning comparison, not a fixed SLA. For verified real-world execution speed under deadline pressure, see the KDA TDR case study (80+ high-fidelity review screens delivered in one week once multi-role policy flows were mapped).",
+          },
+        ],
+        matrix: {
+          title: "Turnaround breakdown by deliverable and scope dependency",
+          columns: [
+            "Deliverable scope",
+            "With UDS v0.1 in place",
+            "Blank canvas (indicative)",
+            "Why it accelerates & key dependencies",
+          ],
+          rows: [
+            {
+              decision: "Single feature / flow (3–5 screens)",
+              implementation: "0.5 – 1 working day",
+              evidence: "2 – 4 working days",
+              metric: "Zero component setup; depends on clear user story & edge-case inputs",
+            },
+            {
+              decision: "Clickable usability prototype (10–15 screens)",
+              implementation: "2 – 3 working days",
+              evidence: "6 – 9 working days",
+              metric: "Reuses 19 workflow modules & linked interaction states; ready for testing in week 1",
+            },
+            {
+              decision: "Multi-module MVP / SaaS wireframe pack (20–30 screens)",
+              implementation: "4 – 6 working days",
+              evidence: "12 – 15+ working days",
+              metric: "Starts from 30 Desktop + Mobile templates; scales with domain logic & review speed",
+            },
+            {
+              decision: "Brand Hi-Fi token conversion (Lo-Fi → company theme)",
+              implementation: "1 – 2 working days (token rebinding + QA)",
+              evidence: "5 – 10 working days (component restyling)",
+              metric: "Rebinds Tier 1 brand/status/type tokens across all 650 families once brand guidelines exist",
+            },
+            {
+              decision: "Enterprise workflow audit & redesign module",
+              implementation: "3 – 5 working days",
+              evidence: "8 – 12 working days",
+              metric: "Compact density, tables, filters, bulk actions & permissions already parameterized",
+            },
+          ],
+          caption:
+            "Ranges assume one designer working with established problem scope; dedicated user research, novel custom data visualizations, or legal/compliance copy reviews add time independently of UI assembly.",
+        },
+      },
+      {
+        id: "roadmap-and-governance",
+        type: "reflection",
+        heading: "Honest v0.1 boundaries and roadmap to production code",
+        paragraphs: [
+          "Treating a design system seriously means being candid about its current maturity. Version 0.1 deliberately focuses on structural coverage and variable architecture across pages 00 through 15. Pages 16 (Playground & Testing) and 17 (Documentation & Changelog) are staged as structural shells awaiting formal long-copy stress-test suites, localization audits, and versioned release notes. During my own QA review of the 30 page templates, I also identified minor v0.1 refinements to address next, specifically tightening mobile narrow-column wrapping in the Data Management Table template and diversifying sample metrics across repeated dashboard card instances.",
+          "The next milestone bridges Figma directly to frontend code: exporting the --uds-* variable collections into W3C Design Tokens JSON paired with accessible React and Tailwind CSS primitives so teams inherit both the Figma architecture and a synchronized code starter kit.",
+        ],
+      },
+    ],
+    relatedProjects: ["kda-tdr", "c3ihub"],
+  },
+
+  // =========================================================================
+  // 4. IIT KANPUR C3iHub: CYBERSECURITY COLLECTION (Flagship #4)
   // =========================================================================
   {
     slug: "c3ihub",
@@ -862,7 +1332,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
   },
 
   // =========================================================================
-  // 4. KANPUR DEVELOPMENT AUTHORITY — TDR PLATFORM (Flagship #4)
+  // 5. KANPUR DEVELOPMENT AUTHORITY: TDR PLATFORM (Flagship #4)
   // =========================================================================
   {
     slug: "kda-tdr",
@@ -921,14 +1391,14 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
   },
 
   // =========================================================================
-  // 5. NADI PULSE — HEALTHCARE MOBILE EXPERIENCE (Additional Featured #5)
+  // 6. NADI PULSE: HEALTHCARE MOBILE EXPERIENCE (Additional Featured #5)
   // =========================================================================
   {
     slug: "nadi-pulse",
     name: "Nadi Pulse",
     title: "Bringing structure to a connected Ayurvedic healthcare experience",
     summary:
-      "Ecosystem mapping in FigJam, information architecture, wireframes, and 60+ high-fidelity dual-role mobile screens in Figma for Nadi Pulse—uniting a Bluetooth pulse-sensing wristband, patient Dosha diagnostics, and clinical doctor workflows.",
+      "Ecosystem mapping in FigJam, information architecture, wireframes, and 60+ high-fidelity dual-role mobile screens in Figma for Nadi Pulse, uniting a Bluetooth pulse-sensing wristband, patient Dosha diagnostics, and clinical doctor workflows.",
     contextLine: "Nadi Pulse · Connected healthcare IA, dual-role mobile UX/UI & Figma system",
     role: "Information architecture, ecosystem mapping, wireframes, mobile UX/UI (Figma), and implementation contribution",
     organisation: "Nadi Pulse",
@@ -946,7 +1416,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
       layout: "wide",
     },
     overview: [
-      "Nadi Pulse is a connected Ayurvedic healthcare platform pairing a wearable pulse-sensing wristband with mobile software for patients, general wellness users, and clinical practitioners. Early requirements spanned diagnostics, educational guidance, appointment scheduling, device pairing, and doctor records—leaving scattered touchpoints without a clear navigation structure.",
+      "Nadi Pulse is a connected Ayurvedic healthcare platform pairing a wearable pulse-sensing wristband with mobile software for patients, general wellness users, and clinical practitioners. Early requirements spanned diagnostics, educational guidance, appointment scheduling, device pairing, and doctor records, leaving scattered touchpoints without a clear navigation structure.",
       "I started at the ecosystem level in FigJam, mapping how the wristband, patients, Ayurvedic doctors, medical doctors, and practicing student clinicians interact across onboarding and care cycles. From that architecture I progressed through low-fidelity wireframes into more than 60 high-fidelity mobile screens spanning both the Patient and Doctor modules, aligned to engineering tokens and taken into functional implementation.",
     ],
     sections: [
@@ -955,7 +1425,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
         type: "informationArchitecture",
         heading: "Mapping a multi-actor hardware-and-care ecosystem",
         paragraphs: [
-          "Designing for healthcare breaks down when screens are drawn before role boundaries are defined. In FigJam, I mapped the complete N Pulse ecosystem around the physical wristband and three distinct user groups—Patients and General Users, Ayurvedic and Medical Doctors, and Practicing Ayurvedic Students running supervised test cases—before breaking down real-world edge cases such as a patient registered by a doctor via phone number who opens the app for the first time without a Prakriti baseline.",
+          "Designing for healthcare breaks down when screens are drawn before role boundaries are defined. In FigJam, I mapped the complete N Pulse ecosystem around the physical wristband and three distinct user groups (Patients and General Users, Ayurvedic and Medical Doctors, and Practicing Ayurvedic Students running supervised test cases) before breaking down real-world edge cases such as a patient registered by a doctor via phone number who opens the app for the first time without a Prakriti baseline.",
         ],
         matrix: {
           title: "Role-based product architecture mapped in FigJam",
@@ -1001,7 +1471,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
         type: "wireframes",
         heading: "Establishing hierarchy through low-fidelity wireframes",
         paragraphs: [
-          "Before introducing colour or clinical graphics, I translated the FigJam user flows into low-fidelity structural wireframes for both Patient and Doctor roles. This stage resolved the bottom navigation taxonomy—Home, Search, Wristband, Appointments, and Profile—ensuring that unfamiliar Ayurvedic diagnostic indicators and practical booking tasks never competed for the same visual focus.",
+          "Before introducing colour or clinical graphics, I translated the FigJam user flows into low-fidelity structural wireframes for both Patient and Doctor roles. This stage resolved the bottom navigation taxonomy (Home, Search, Wristband, Appointments, and Profile), ensuring that unfamiliar Ayurvedic diagnostic indicators and practical booking tasks never competed for the same visual focus.",
         ],
         media: [
           {
@@ -1021,7 +1491,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
         type: "finalUi",
         heading: "Hardware pairing and progressive patient onboarding",
         paragraphs: [
-          "Connected health apps frequently lose first-time users during Bluetooth setup or lengthy medical questionnaires. I separated hardware pairing from profile intake and included an explicit Skip path so users without a wristband nearby—or patients whose phone number was pre-entered by a doctor—could still enter the app cleanly. Profile setup was broken into three short progress-tracked steps: basic identity, tactile biometric sliders (height and weight), and optional medical record uploads.",
+          "Connected health apps frequently lose first-time users during Bluetooth setup or lengthy medical questionnaires. I separated hardware pairing from profile intake and included an explicit Skip path so users without a wristband nearby, or patients whose phone number was pre-entered by a doctor, could still enter the app cleanly. Profile setup was broken into three short progress-tracked steps: basic identity, tactile biometric sliders (height and weight), and optional medical record uploads.",
         ],
         media: [
           {
@@ -1041,7 +1511,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
         type: "finalUi",
         heading: "Translating Dosha diagnostics across Patient and Doctor workflows",
         paragraphs: [
-          "To make traditional Ayurvedic pulse assessment understandable on a mobile screen, I paired colour-coded Vata, Pitta, and Kapha balance rings with a calm neutral canvas (#F3F2F2), clinical teal accents (#009688), a focused 60-second Check Nadi countdown, and multi-channel pulse waveform history—linking diagnostic status directly to practical suggestions across Yoga, Sports, and Diet.",
+          "To make traditional Ayurvedic pulse assessment understandable on a mobile screen, I paired colour-coded Vata, Pitta, and Kapha balance rings with a calm neutral canvas (#F3F2F2), clinical teal accents (#009688), a focused 60-second Check Nadi countdown, and multi-channel pulse waveform history, linking diagnostic status directly to practical suggestions across Yoga, Sports, and Diet.",
           "The Doctor module reuses the same visual grammar while reorganising layout density around clinical workflows: verified doctor onboarding, appointment queue management with fast Modify actions, per-patient Dosha breakdowns (Vata, Pitta, Kapha), inline report entry, medical record attachments, and direct Check Nadi & Add / Share result actions.",
         ],
         principles: [
@@ -1093,7 +1563,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
   },
 
   // =========================================================================
-  // 6. AXAL POWER — DIGITAL DESIGN FOR ENERGY TECHNOLOGY (Additional Featured #6)
+  // 7. AXAL POWER: DIGITAL DESIGN FOR ENERGY TECHNOLOGY (Additional Featured #6)
   // =========================================================================
   {
     slug: "axal-power",

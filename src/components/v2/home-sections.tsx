@@ -5,6 +5,7 @@ import { ARCHIVE_PROJECTS, getProjectBySlug } from "@/content/projects";
 export function HomeSections() {
   const vanRaam = getProjectBySlug("van-raam")!;
   const homemade = getProjectBySlug("homemade")!;
+  const designSystem = getProjectBySlug("universal-design-system")!;
   const c3ihub = getProjectBySlug("c3ihub")!;
   const kdaTdr = getProjectBySlug("kda-tdr")!;
   const nadiPulse = getProjectBySlug("nadi-pulse")!;
@@ -134,7 +135,69 @@ export function HomeSections() {
             </article>
           </div>
 
-          {/* 2C. SPLIT HORIZONTAL FEATURE: Kanpur Development Authority — TDR */}
+          {/* 2C. ARCHITECTURAL SYSTEMS FEATURE: Universal Design System v0.1 Lo-Fi */}
+          <article className="group relative py-14 md:py-20 border-b border-[#D8D7D1]">
+            <div className="w-full overflow-hidden rounded-[4px] border border-[#D8D7D1] bg-[#ECEBE4]">
+              {designSystem.hero && (
+                <Image
+                  src={designSystem.hero.src}
+                  alt={designSystem.hero.alt}
+                  width={designSystem.hero.width}
+                  height={designSystem.hero.height}
+                  sizes="(max-width: 768px) 100vw, (max-width: 1280px) 92vw, 1152px"
+                  className="w-full h-auto block transition-transform duration-300 ease-[cubic-bezier(0.2,0.8,0.2,1)] group-hover:scale-[1.015]"
+                />
+              )}
+            </div>
+
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 mt-7 md:mt-9 items-start">
+              <div className="lg:col-span-5 space-y-3">
+                <p className="type-meta text-[#555555]">{designSystem.name}</p>
+                <h3 className="type-project-title text-[#171717]">
+                  <Link
+                    href={`/work/${designSystem.slug}`}
+                    className="after:absolute after:inset-0 group-hover:text-[#244BFF] transition-colors duration-150 focus-visible:outline-none focus-visible:underline focus-visible:decoration-[#244BFF] focus-visible:decoration-2 focus-visible:underline-offset-[5px]"
+                  >
+                    {designSystem.title}
+                  </Link>
+                </h3>
+                <p className="type-meta text-[#555555] pt-1">{designSystem.contextLine}</p>
+              </div>
+
+              <div className="lg:col-span-7 space-y-6">
+                <p className="type-body-secondary">{designSystem.summary}</p>
+
+                <dl className="divide-y divide-[#D8D7D1] border-t border-b border-[#D8D7D1]">
+                  <div className="py-3.5 grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-4 items-baseline">
+                    <dt className="sm:col-span-4 text-[16px] font-medium text-[#171717]">
+                      System inventory
+                    </dt>
+                    <dd className="sm:col-span-8 text-[16px] text-[#555555] leading-[1.55]">
+                      650 component families (910 symbols), 3-tier Figma Variables, 19 UX workflows, and 30 Desktop + Mobile page templates.
+                    </dd>
+                  </div>
+                  <div className="py-3.5 grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-4 items-baseline">
+                    <dt className="sm:col-span-4 text-[16px] font-medium text-[#171717]">
+                      Company value
+                    </dt>
+                    <dd className="sm:col-span-8 text-[16px] text-[#555555] leading-[1.55]">
+                      Brand-agnostic semantic tokens adapt to any company identity while covering SaaS, AI, commerce, booking, and enterprise workflows.
+                    </dd>
+                  </div>
+                  <div className="py-3.5 grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-4 items-baseline">
+                    <dt className="sm:col-span-4 text-[16px] font-medium text-[#171717]">
+                      Indicative turnaround
+                    </dt>
+                    <dd className="sm:col-span-8 text-[16px] text-[#555555] leading-[1.55]">
+                      0.5–1 day for a 3–5 screen feature flow, 2–3 days for a testable prototype, and 4–6 days for an MVP architecture once scope aligns.
+                    </dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+          </article>
+
+          {/* 2D. SPLIT HORIZONTAL FEATURE: Kanpur Development Authority — TDR */}
           <article className="group relative grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 pt-14 md:pt-20 items-start">
             <div className="lg:col-span-5 space-y-4">
               <p className="type-meta text-[#555555]">{kdaTdr.name}</p>

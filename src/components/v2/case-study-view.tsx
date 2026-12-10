@@ -56,14 +56,16 @@ function VerifiedChartBlock({ chart }: { chart: VerifiedChart }) {
 
           return (
             <div key={bar.label} role="listitem" className="space-y-2">
-              <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 text-[16px]">
-                <span className="font-medium text-[#171717]">
-                  {bar.label}
+              <div className="flex items-baseline justify-between gap-4 text-[16px]">
+                <div className="min-w-0">
+                  <span className="font-medium text-[#171717] block">{bar.label}</span>
                   {bar.note && (
-                    <span className="font-normal text-[#555555]"> — {bar.note}</span>
+                    <span className="font-normal text-[14px] text-[#555555] block mt-0.5 leading-[1.45]">
+                      {bar.note}
+                    </span>
                   )}
-                </span>
-                <span className="font-medium text-[#171717] tabular-nums shrink-0">
+                </div>
+                <span className="font-medium text-[#171717] tabular-nums shrink-0 text-right">
                   {bar.valueLabel ?? `${bar.count} / ${bar.total}`}
                 </span>
               </div>
@@ -147,7 +149,7 @@ export function CaseStudyView({ project }: { project: PortfolioProject }) {
                     target="_blank"
                     rel="noopener noreferrer"
                     data-track-action={link.trackAction || "EXTERNAL_LINK"}
-                    data-track-title={`${project.name} — ${link.label}`}
+                    data-track-title={`${project.name}: ${link.label}`}
                     className="inline-flex items-center min-h-[44px] text-[16px] font-medium text-[#244BFF] underline decoration-[#244BFF]/50 underline-offset-[5px] hover:decoration-[#244BFF]"
                   >
                     {link.label}

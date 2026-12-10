@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       canonical: `/work/${project.slug}`,
     },
     openGraph: {
-      title: `${project.name} — ${project.title}`,
+      title: `${project.name}: ${project.title}`,
       description: project.summary,
       ...(project.hero
         ? {
