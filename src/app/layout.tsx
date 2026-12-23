@@ -56,7 +56,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${geist.variable} ${newsreader.variable}`}>
+    <html lang="en" className={`${geist.variable} ${newsreader.variable}`} suppressHydrationWarning>
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(){try{var p=window.location.pathname;var q=window.location.search.indexOf("intro=1")!==-1;var r=window.matchMedia("(prefers-reduced-motion: reduce)").matches;if((p==="/"&&!r)||q){document.documentElement.setAttribute("data-retro-boot","1");}}catch(e){}})();`,
+          }}
+        />
+      </head>
       <body className="min-h-screen bg-[#F5F4EF] text-[#171717] antialiased selection:bg-[#244BFF] selection:text-white">
         <a href="#main-content" className="skip-link">
           Skip to main content

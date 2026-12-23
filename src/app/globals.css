@@ -237,6 +237,32 @@ body {
   animation-fill-mode: forwards;
 }
 
+/* Pre-paint backdrop while early-2000s preloader initializes on homepage (zero hero flash) */
+html[data-retro-boot="1"] body,
+html[data-retro-boot="mounted"] body {
+  overflow: hidden;
+}
+
+html[data-retro-boot="1"]::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  background-color: #D9D6CE;
+  background-image: radial-gradient(rgba(122, 118, 108, 0.34) 0.75px, transparent 0.75px);
+  background-size: 4px 4px;
+  pointer-events: none;
+}
+
+@media (max-width: 767px) {
+  html[data-retro-boot="1"]::after {
+    background-color: #A7BC90;
+    background-image: linear-gradient(rgba(24, 36, 20, 0.07) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(24, 36, 20, 0.07) 1px, transparent 1px);
+    background-size: 3px 3px;
+  }
+}
+
 /* Reduced motion compliance */
 @media (prefers-reduced-motion: reduce) {
   html {
