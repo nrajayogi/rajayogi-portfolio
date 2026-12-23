@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: `${BASE_URL}/`, lastModified: new Date() },
     { url: `${BASE_URL}/work`, lastModified: new Date() },
+    { url: `${BASE_URL}/ai-workspace`, lastModified: new Date() },
     { url: `${BASE_URL}/work/archive`, lastModified: new Date() },
     { url: `${BASE_URL}/about`, lastModified: new Date() },
     ...caseStudyEntries,

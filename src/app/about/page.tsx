@@ -50,6 +50,14 @@ export default function AboutPage() {
                 {ABOUT_CONTENT.aiWorkflow.heading}
               </h2>
               <p className="type-body">{ABOUT_CONTENT.aiWorkflow.body}</p>
+              <div>
+                <Link
+                  href="/ai-workspace"
+                  className="inline-flex items-center min-h-[44px] text-[16px] font-medium text-[#171717] editorial-link"
+                >
+                  Explore My AI Workspace
+                </Link>
+              </div>
             </div>
           </div>
 

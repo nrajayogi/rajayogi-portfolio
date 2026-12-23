@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 
 const NAV_ITEMS = [
   { label: "Work", href: "/#work", matchPrefix: "/work" },
+  { label: "AI Workspace", href: "/ai-workspace", matchPrefix: "/ai-workspace" },
   { label: "About", href: "/about", matchPrefix: "/about" },
   {
     label: "Résumé",

@@ -80,7 +80,7 @@ const LIVE_PROJECTS: LiveProjectSlide[] = [
     name: "Nadi Pulse",
     liveStatus: "Connected Ayurvedic healthcare ecosystem",
     summary:
-      "Dual-role mobile architecture spanning 60+ Figma screens, FigJam ecosystem mapping, and optional Bluetooth wristband onboarding uniting patient Dosha diagnostics with doctor workflows.",
+      "Dual-role mobile architecture covering 60+ Figma screens, FigJam ecosystem mapping, and optional Bluetooth wristband onboarding for patient Dosha tracking and doctor workflows.",
     caseStudyHref: "/work/nadi-pulse",
     coverSrc: "/images/covers/cover-nadi-pulse.webp",
     coverAlt: "Nadi Pulse architectural editorial cover with official lotus emblem",
@@ -185,7 +185,7 @@ export function LiveProjectsStrip() {
               Live projects
             </h2>
             <span className="hidden sm:inline text-[16px] text-[#8E9099]">
-              Shipped across web, iOS, and Android
+              Web, iOS, and Android
             </span>
           </div>
 

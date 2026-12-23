@@ -176,7 +176,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     },
     overview: [
       "Assembly workers at Van Raam build adapted bicycles that are heavier and more customised than standard frames. Existing ceiling hoists remove the dead weight of the frame, yet they still rely on manual vertical button presses and do not help keep fasteners, cables, and brakes inside the worker's ergonomic golden zone (between knee and shoulder height). Repeatedly reaching outside that zone accumulates shoulder, neck, and lower-back strain across a shift.",
-      "Rather than building an unsafe physical autonomous hoist first, I prototyped hoist behavior in Meta Quest 3 mixed reality and ran a within-subjects Wizard-of-Oz study comparing three models of shared initiative (Voice, Nudge, and Semi-Automatic) across 15 valid participants and three assembly tasks. The study revealed a decisive separation between machine trust and perceived control: workers did not distrust autonomy, they rejected having assistance imposed rather than offered.",
+      "Before building a physical autonomous hoist, I prototyped hoist behavior in Meta Quest 3 mixed reality and ran a within-subjects Wizard-of-Oz study comparing three models of shared initiative (Voice, Nudge, and Semi-Automatic) across 15 valid participants and three assembly tasks. The study showed a clear gap between trust and perceived control: participants did not distrust the hoist, they simply wanted assistance to be offered rather than forced on them.",
     ],
     verifiedOutcome:
       "13 of 14 participants chose Voice first overall (Chi-square p < .001), rating it highest on overall ease (6.20 vs 4.40 and 4.00 / 7; Friedman p < .001, Kendall's W = 0.54) and perceived control (4.13 vs 3.07 and 2.20 / 5; p = .001, W = 0.49), while trust in the hoist did not significantly differ across modes (p = .185).",
@@ -237,7 +237,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
         type: "exploration",
         heading: "Comparing three points along the tool–agent spectrum",
         paragraphs: [
-          "Rather than judging a single autonomous concept in isolation, I kept the workstation, bicycle frame, motion dynamics, and ergonomic sensing identical while varying only who initiated hoist movement. Running all three behaviors through a counterbalanced 45-minute Wizard-of-Oz session inside the same XR testbed allowed each participant to experience and directly compare worker-initiated, suggested, and system-initiated assistance on identical assembly tasks.",
+          "Instead of testing a single autonomous concept in isolation, I kept the workstation, bicycle frame, motion dynamics, and ergonomic sensing identical while changing only who initiated hoist movement. Running all three behaviors through a counterbalanced 45-minute Wizard-of-Oz session inside the same XR testbed allowed each participant to directly compare worker-initiated, suggested, and system-initiated assistance on the same assembly tasks.",
         ],
         media: [
           {
@@ -257,7 +257,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
         type: "prototyping",
         heading: "Meta Quest 3 mixed-reality testbed and ergonomics engine",
         paragraphs: [
-          "At the core sits a dual-pipeline Unity C# architecture. Pipeline A makes the worker's body legible: a one-step stature calibration pairs headset and controller tracking with Dutch DINED anthropometric reach tables (DinedDataHardcoded.cs, ReachZoneCalculator.cs) to classify hand posture frame-by-frame into Above Shoulder, Golden Zone, or Below Knee risk bands aligned with REBA/RULA thresholds. Pipeline B routes controller, wrist-rotation, voice, and Wizard-of-Oz commands through a single smoothed MotorController and PhysicsRope simulation so motion feels weighted and consistent across modes.",
+          "The prototype runs on a two-part Unity C# setup. Pipeline A tracks the worker's posture: a one-step stature calibration pairs headset and controller tracking with Dutch DINED anthropometric reach tables (DinedDataHardcoded.cs, ReachZoneCalculator.cs) to classify hand posture frame-by-frame into Above Shoulder, Golden Zone, or Below Knee risk bands aligned with REBA/RULA thresholds. Pipeline B routes controller, wrist-rotation, voice, and Wizard-of-Oz commands through a single smoothed MotorController and PhysicsRope simulation so motion feels weighted and consistent across modes.",
           "Several engineering failures directly shaped the final design. Early fully virtual factory scenes risked real-world furniture collisions and encouraged unnatural 'video-game' movement, prompting the shift to Meta Quest 3 mixed-reality passthrough. I resolved Quest upper-body avatar jitter by decoupling locomotion from skeletal bone animation, and split controller inputs cleanly across hands (left hand for position and height; right hand for frame manipulation and wrist yaw) so input friction would not confound the study.",
         ],
         formula: {
@@ -437,7 +437,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
         type: "reflection",
         heading: "Design direction, methodological limits, and next validation",
         paragraphs: [
-          "The central insight of the thesis is not a verdict against autonomy; it is a map of where autonomy belongs. Because trust stayed flat while perceived control varied dramatically, an industrial hoist does not earn adoption by acting smarter in isolation; it earns adoption by offering its competence rather than imposing it.",
+          "The main takeaway from the thesis is not that automation fails, but that timing and control matter. Trust stayed steady across all three modes while perceived control dropped sharply whenever the hoist moved on its own, showing that workers prefer assistance they can request or approve.",
           "Because the study ran in simulated XR with a Wizard-of-Oz operator, its findings apply directly to interaction behavior (initiative, timing, legibility, and control) rather than hardware reliability or certified workplace injury reduction. Wizard-of-Oz gave Voice ideal recognition without factory noise, PPE, or shift-long vocal fatigue; XR did not reproduce real bicycle frame inertia or multi-hour musculoskeletal load; the 3-order Latin square leaves a small carryover residual; and the non-significant trust test indicates no detected difference at n = 14 rather than proven equality.",
         ],
         principles: [
@@ -453,7 +453,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
           },
           {
             title: "Make autonomy situational and permission-based",
-            rule: "Separate sensing, proposing, and acting: reserve stronger system initiative for severe reaches where posture genuinely fails the worker, arriving as a clear proposal rather than a fait accompli.",
+            rule: "Separate sensing, proposing, and acting: reserve stronger system initiative for severe reaches where posture genuinely fails the worker, showing a clear proposal before the hoist moves.",
             grounding: "Semi-Automatic rose to 5/14 on Cage Access yet scored 2.20/5 on control when applied globally; aligns with Mok et al. on proactive robotic dominance.",
           },
           {
@@ -844,8 +844,8 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
       layout: "wide",
     },
     overview: [
-      "Universal Design System (v0.1 · Lo-Fi) is a grayscale Figma foundation I architected for mobile apps, responsive websites, SaaS platforms, enterprise software, dashboards, AI workspaces, and commerce. Across 16 populated specification pages, it separates structural UX architecture (hierarchy, state completeness, accessibility, and responsive behavior) from premature visual styling so teams can align on product logic before investing in high-fidelity branding or engineering sprints.",
-      "Rather than a flat wireframe stencil kit that has to be redrawn once approved, every screen is composed from native Figma Variables, three-tier tokens (Primitives, Semantic, Component), Auto Layout, linked instances, and configurable slots. When a company adopts the base library, brand colors, typography, and radii rebind at the token layer while all 650 component families and 30 responsive page templates inherit the change intact.",
+      "Universal Design System (v0.1 · Lo-Fi) is a grayscale Figma foundation I built for mobile apps, responsive websites, SaaS platforms, enterprise software, dashboards, AI workspaces, and commerce. Across 16 populated specification pages, it separates structural UX architecture (hierarchy, state completeness, accessibility, and responsive behavior) from early visual styling so teams can align on product logic before investing in high-fidelity branding or engineering sprints.",
+      "Unlike a flat wireframe stencil kit that has to be redrawn once approved, every screen is built from native Figma Variables, three-tier tokens (Primitives, Semantic, Component), Auto Layout, linked instances, and configurable slots. When a company adopts the base library, brand colors, typography, and radii rebind at the token layer while all 650 component families and 30 responsive page templates update together.",
     ],
     verifiedOutcome:
       "Verified Figma file inventory: 16 populated specification pages, 650 unique component families (99 multi-variant sets + 551 standalone components; 910 component symbols total), 2,229 linked instances, 643 configurable slots, 155 categorized Lucide icons, 19 reusable UX workflows, and 30 Desktop + Mobile page templates.",
@@ -994,7 +994,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
         heading: "Accessible components, slots, and multi-domain depth",
         paragraphs: [
           "Across pages 03 through 15, the library covers the full surface area of modern digital products, not just basic buttons and inputs, but complex domain modules that normally force teams to invent ad-hoc UI mid-sprint. Every interactive control documents complete states (Default, Hover, Pressed, Focused, Selected, Disabled, plus Error, Warning, Success, Read-only, and Loading on form controls) and ships with accessibility baked directly into the Lo-Fi layer: a 2 px-gap visible focus ring, written status labels paired with icons rather than color alone, grayscale-safe chart encodings using dashed strokes and open/solid markers, persistent input labels, and a dedicated 48 px Touch size mode.",
-          "Higher-level compositions leverage 643 Figma slots across cards, overlays, data displays, layouts, and page templates so designers can swap domain content cleanly without detaching master instances.",
+          "Higher-level compositions use 643 Figma slots across cards, overlays, data displays, layouts, and page templates so designers can swap domain content cleanly without detaching master instances.",
         ],
         matrix: {
           title: "Verified Figma architecture across all 16 populated specification pages",
@@ -1101,13 +1101,13 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
               "Eliminates blank-canvas friction on high-complexity screens that usually consume disproportionate design hours.",
           },
           {
-            title: "Accessibility and edge-case hygiene up front",
+            title: "Accessibility and edge cases built in early",
             rule: "Every template pairs Desktop and Mobile layouts with explicit Interaction, Accessibility, and Responsive specifications plus loading, empty, and error states.",
             grounding:
               "Prevents late-stage QA rework and reduces ambiguous edge cases during engineering sprint planning.",
           },
           {
-            title: "Engineering-ready mental model",
+            title: "Aligned with frontend code structure",
             rule: "CSS-aligned --uds-* token names, predictable component props (text, boolean, instance swap, slots), and Auto Layout mirror React and Tailwind architecture.",
             grounding:
               "Shortens design-to-code translation and makes it straightforward to graduate tokens into production CSS/JSON.",
@@ -1179,7 +1179,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
         type: "validation",
         heading: "Indicative turnaround time with the base system in place",
         paragraphs: [
-          "A practical question any hiring manager, founder, or product lead asks is: how much faster can we actually ship when this base system is already built? Rather than claiming artificial speed guarantees, the model below lays out transparent, indicative planning ranges for a single product designer working from aligned requirements, comparing blank-canvas creation against assembling on top of Universal Design System v0.1.",
+          "A practical question any hiring manager, founder, or product lead asks is: how much faster can a team ship when this base system is already built? Instead of promising fixed speed guarantees, the model below gives transparent planning ranges for one product designer working from aligned requirements, comparing blank-canvas work against building on Universal Design System v0.1.",
           "The time savings come from eliminating repetitive mechanical setup (drawing form states, wiring focus rings, setting up 375 px / 768 px / 1440 px grids, building tables and overlays from scratch), NOT from cutting corners on product thinking. That reclaimed time goes directly into deeper problem framing, edge-case coverage, usability testing, and tighter collaboration with engineering. Actual delivery time always scales with requirement clarity, domain complexity, copy readiness, and stakeholder review turnaround.",
         ],
         charts: [
@@ -1290,7 +1290,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
         type: "reflection",
         heading: "Honest v0.1 boundaries and roadmap to production code",
         paragraphs: [
-          "Treating a design system seriously means being candid about its current maturity. Version 0.1 deliberately focuses on structural coverage and variable architecture across pages 00 through 15. Pages 16 (Playground & Testing) and 17 (Documentation & Changelog) are staged as structural shells awaiting formal long-copy stress-test suites, localization audits, and versioned release notes. During my own QA review of the 30 page templates, I also identified minor v0.1 refinements to address next, specifically tightening mobile narrow-column wrapping in the Data Management Table template and diversifying sample metrics across repeated dashboard card instances.",
+          "Version 0.1 focuses on structural coverage and variable architecture across pages 00 through 15. Pages 16 (Playground & Testing) and 17 (Documentation & Changelog) are staged as structural shells awaiting long-copy stress-test suites, localization audits, and versioned release notes. During my own QA review of the 30 page templates, I also identified minor v0.1 refinements to address next, specifically tightening mobile narrow-column wrapping in the Data Management Table template and diversifying sample metrics across repeated dashboard card instances.",
           "The next milestone bridges Figma directly to frontend code: exporting the --uds-* variable collections into W3C Design Tokens JSON paired with accessible React and Tailwind CSS primitives so teams inherit both the Figma architecture and a synchronized code starter kit.",
         ],
       },
@@ -1460,7 +1460,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     name: "Nadi Pulse",
     title: "Bringing structure to a connected Ayurvedic healthcare experience",
     summary:
-      "Ecosystem mapping in FigJam, information architecture, wireframes, and 60+ high-fidelity dual-role mobile screens in Figma for Nadi Pulse, uniting a Bluetooth pulse-sensing wristband, patient Dosha diagnostics, and clinical doctor workflows.",
+      "Ecosystem mapping in FigJam, information architecture, wireframes, and 60+ high-fidelity dual-role mobile screens in Figma for Nadi Pulse, covering a Bluetooth pulse-sensing wristband, patient Dosha tracking, and clinical doctor workflows.",
     contextLine: "Nadi Pulse · Connected healthcare IA, dual-role mobile UX/UI & Figma system",
     role: "Information architecture, ecosystem mapping, wireframes, mobile UX/UI (Figma), and implementation contribution",
     organisation: "Nadi Pulse",
@@ -1588,7 +1588,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
             grounding: "Reduced cognitive friction for first-time healthcare users while preserving optional clinical history capture.",
           },
           {
-            title: "Make diagnostic signals calm and scannable",
+            title: "Keep diagnostic readings clear to read",
             rule: "Pair Vata, Pitta, and Kapha balance gauges with clear numerical ranges, waveform history, and a single-focus 60-second capture screen rather than dense clinical tables.",
             grounding: "Helped non-specialist patients distinguish current state, capture status, and next action immediately.",
           },
