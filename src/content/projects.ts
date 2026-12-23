@@ -465,12 +465,12 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     name: "Homemade",
     title: "Making sustainable food pickup easier to choose",
     summary:
-      "Research-backed pickup incentive system, Figma consumer flows, and offline-first React Native prototype for Homemade B.V. Grounded in dark-pattern policy and habit research; evaluated across three moderated group usability sessions (N = 3, 9 attendees).",
-    contextLine: "Homemade B.V., Enschede · UX research, systems design & React Native · Sep 2024 – Feb 2026",
-    role: "Interaction Technology Intern (UX research, systems design & React Native prototype)",
-    organisation: "Homemade B.V., Enschede (MSc Interaction Technology internship)",
-    period: "September 2024 – February 2026",
-    status: "Figma flows, functional React Native prototype, and moderated group usability study",
+      "Redesigned consumer mobile app now live on the Apple App Store and Google Play for Homemade B.V., paired with a research-backed pickup incentive system and offline-first React Native prototype evaluated across three moderated group usability sessions (N = 3, 9 attendees).",
+    contextLine: "Homemade B.V., Enschede · Live on iOS & Android · UX research, product design & React Native · Sep 2024 – Feb 2026",
+    role: "Project-based UI/UX Designer & Interaction Technology Intern (UX research, product design & React Native)",
+    organisation: "Homemade B.V., Enschede (Product design & MSc Interaction Technology internship)",
+    period: "September 2024 – February 2026 (App live on iOS & Android)",
+    status: "Live on Apple App Store & Google Play (consumer app); pickup incentives evaluated in moderated group study",
     featuredTier: "flagship",
     hero: {
       src: "/images/homemade/homemade-rewards-dashboard.png",
@@ -483,12 +483,24 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
       layout: "wide",
     },
     overview: [
-      "At Homemade, local home chefs cook, package, and frequently deliver their own meals. Every delivery takes time directly away from the kitchen, limiting how many orders a chef can fulfil in a day. Rather than treating the brief as a generic discount campaign, I framed the design problem around giving time back to chefs through a transparent, chef- and profit-neutral pickup incentive system.",
-      "During my MSc Interaction Technology internship (focused study Nov 2025 – Feb 2026 alongside broader platform work), I translated behavioral research and dark-pattern policy safeguards into Figma ordering flows, an offline-first React Native and Expo prototype, an AI assistant with strict privacy guardrails, and a moderated group usability evaluation, while aligning cross-platform UI patterns with Homemade's chef onboarding websites.",
+      "At Homemade, local home chefs cook, package, and frequently deliver their own meals. Every delivery takes time directly away from the kitchen, limiting how many orders a chef can fulfil in a day. Rather than treating the brief as a generic discount campaign, I framed the design problem around giving time back to chefs through a clearer consumer ordering experience and a transparent, chef- and profit-neutral pickup incentive system.",
+      "The redesigned Homemade consumer app is now live on both the Apple App Store and Google Play across the Netherlands. Alongside designing the end-to-end Figma consumer flows and aligning patterns with Homemade's chef onboarding websites, I used my MSc Interaction Technology internship (focused study Nov 2025 – Feb 2026) to translate behavioral research and dark-pattern policy safeguards into an offline-first React Native and Expo prototype, an AI assistant with strict privacy guardrails, and a moderated group usability evaluation.",
     ],
     verifiedOutcome:
-      "Across moderated group evaluation (N = 3 sessions; 9 attendees), incentivised scenario pickup selection rose from 1/7 (14.3%) at baseline to 37/42 (88.1%) across six structured scenarios (Fisher exact p = 0.000208, indicative repeated-measures evidence), while task testing exposed checkout coupon transparency and Squads comprehension as critical trust gates.",
+      "Consumer app shipped live on the Apple App Store and Google Play. In the moderated pickup-incentives evaluation (N = 3 sessions; 9 attendees), incentivised scenario pickup selection rose from 1/7 (14.3%) at baseline to 37/42 (88.1%) across six structured scenarios (Fisher exact p = 0.000208, indicative repeated-measures evidence), while task testing exposed checkout coupon transparency and Squads comprehension as critical trust gates.",
     links: [
+      {
+        label: "Download on Apple App Store",
+        href: "https://apps.apple.com/nl/app/homemade-b-v/id6547853214",
+        external: true,
+        trackAction: "EXTERNAL_LINK",
+      },
+      {
+        label: "Get it on Google Play",
+        href: "https://play.google.com/store/apps/details?id=com.customer.homemademeals",
+        external: true,
+        trackAction: "EXTERNAL_LINK",
+      },
       {
         label: "View React Native prototype repository (GitHub)",
         href: "https://github.com/nrajayogi/New_Homemade_Consumer_App",
@@ -611,7 +623,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
         type: "validation",
         heading: "Moderated group testing: what actually broke user trust",
         paragraphs: [
-          "To stress-test comprehension, fairness, and checkout behavior before full rollout, I ran three moderated group usability sessions (Matilda, Pod 2, and Pod C; 9 attendees out of roughly 25 invited app users) combining individual tasks (finding rewards, interpreting balances, claiming coupons, applying a discount in cart, and exploring Squads) with structured scenario choices, physical dot-voting barrier cards, and transcribed group discussion.",
+          "To stress-test comprehension, fairness, and checkout behavior ahead of rollout, I ran three moderated group usability sessions (Matilda, Pod 2, and Pod C; 9 attendees out of roughly 25 invited app users) combining individual tasks (finding rewards, interpreting balances, claiming coupons, applying a discount in cart, and exploring Squads) with structured scenario choices, physical dot-voting barrier cards, and transcribed group discussion.",
           "The sessions revealed a decisive gap between discoverability and comprehension. Every group located the Rewards area effortlessly (3/3), yet trust collapsed the moment coupon eligibility or final payable totals looked inconsistent at checkout (only 1/3 completed cart application without confusion). Stacking points, steps, CO2 estimates, daily streaks, and unexplained Squads on the same screen created conceptual overload, confirming that calmer, clearer value rules beat heavier gamification.",
         ],
         charts: [
@@ -741,7 +753,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
         heading: "Traceability, evaluation metrics, and honest boundaries",
         paragraphs: [
           "To keep future parameter tuning auditable, I documented an Evidence → Implementation → Safeguard traceability matrix alongside a KPI dictionary and full post-internship evaluation protocol. When business conditions shift, the team can adjust caps or multipliers without silently reintroducing manipulative patterns.",
-          "I was deliberate about not overstating what a small prototype study can prove. Nine attendees across three group sessions (and seven participants completing repeated Round 4 scenarios) provide high-confidence usability and trust signals, not population-level proof of sustained commercial behavior change. Validating repeat pickup rates, seasonal retention, and long-term habit autonomy requires multi-week live deployment data.",
+          "I was deliberate about not overstating what a small prototype study can prove. While the redesigned Homemade consumer app is now live on iOS and Android, the nine attendees across three group sessions (and seven participants completing repeated Round 4 scenarios) provide high-confidence usability and trust signals for the pickup incentive model rather than population-level proof of sustained commercial behavior change. Validating repeat pickup rates, seasonal retention, and long-term habit autonomy requires multi-week telemetry from live production usage.",
         ],
         matrix: {
           title: "Evidence-to-implementation traceability matrix",

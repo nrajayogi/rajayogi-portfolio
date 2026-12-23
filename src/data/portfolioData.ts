@@ -184,7 +184,7 @@ export const WORK_CASE_STUDIES: CaseStudy[] = [
     coverImage: "/images/homemade/homemade-app-screens.png",
     annotation: "React Native & AI Backend Codebase",
     githubUrl: "https://github.com/nrajayogi/homemade",
-    liveUrl: "https://www.homemadechefs.com/",
+    liveUrl: "https://apps.apple.com/nl/app/homemade-b-v/id6547853214",
     galleryImages: [
       "/images/homemade/homemade-app-screens.png",
       "/images/homemade/homemade-rewards-dashboard.png",
