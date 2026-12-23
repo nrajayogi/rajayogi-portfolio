@@ -62,7 +62,13 @@ export default function AboutPage() {
               <div>
                 <dt className="text-[#555555] mb-1">Practice</dt>
                 <dd className="text-[#171717]">
-                  Product design, UX research, interaction design, and functional prototyping
+                  Product design, UX research, design systems, and functional prototyping
+                </dd>
+              </div>
+              <div>
+                <dt className="text-[#555555] mb-1">Enterprise UI kits</dt>
+                <dd className="text-[#171717]">
+                  SAP Fiori, SAP UI kits, and ServiceNow UI kits
                 </dd>
               </div>
               <div>
@@ -73,7 +79,9 @@ export default function AboutPage() {
               </div>
               <div>
                 <dt className="text-[#555555] mb-1">Languages</dt>
-                <dd className="text-[#171717]">English (professional working), Dutch (learner)</dd>
+                <dd className="text-[#171717]">
+                  English (professional), Telugu (native), Dutch (beginner), Hindi (basic)
+                </dd>
               </div>
               <div className="pt-2 space-y-2">
                 <div>
@@ -131,6 +139,38 @@ export default function AboutPage() {
                   </li>
                 ))}
               </ul>
+            </div>
+          </div>
+        </section>
+
+        {/* Design Systems & Capabilities Ledger */}
+        <section
+          aria-labelledby="capabilities-heading"
+          className="py-12 md:py-16 border-b border-[#D8D7D1]"
+        >
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
+            <div className="lg:col-span-4">
+              <h2 id="capabilities-heading" className="type-section-heading text-[#171717]">
+                Capabilities &amp; systems
+              </h2>
+            </div>
+
+            <div className="lg:col-span-8">
+              <dl className="divide-y divide-[#D8D7D1] border-t border-b border-[#D8D7D1]">
+                {ABOUT_CONTENT.capabilities.map((cap) => (
+                  <div
+                    key={cap.area}
+                    className="py-5 grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-6 items-baseline"
+                  >
+                    <dt className="sm:col-span-4 text-[17px] font-medium text-[#171717]">
+                      {cap.area}
+                    </dt>
+                    <dd className="sm:col-span-8 text-[16px] text-[#555555] leading-[1.6]">
+                      {cap.details}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
             </div>
           </div>
         </section>

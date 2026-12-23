@@ -26,9 +26,9 @@ export function HomeSections() {
             </h2>
           </div>
 
-          {/* 2A. IMMERSIVE LEAD FEATURE: Van Raam — Lift Me Up */}
+          {/* 2A. IMMERSIVE LEAD FEATURE: Van Raam: Lift Me Up */}
           <article className="group relative pb-14 md:pb-20 border-b border-[#D8D7D1]">
-            <div className="w-full overflow-hidden rounded-[4px] border border-[#D8D7D1] bg-[#141518] aspect-[16/9] max-h-[560px] relative">
+            <div className="w-full overflow-hidden rounded-[4px] border border-[#D8D7D1] bg-[#ECEBE4] aspect-[16/9] max-h-[580px] relative">
               {vanRaam.hero && (
                 <Image
                   src={vanRaam.hero.src}
@@ -36,7 +36,7 @@ export function HomeSections() {
                   fill
                   priority
                   sizes="(max-width: 768px) 100vw, (max-width: 1280px) 92vw, 1152px"
-                  className="object-cover object-[50%_58%] transition-transform duration-300 ease-[cubic-bezier(0.2,0.8,0.2,1)] group-hover:scale-[1.015]"
+                  className="object-cover object-center transition-transform duration-300 ease-[cubic-bezier(0.2,0.8,0.2,1)] group-hover:scale-[1.015]"
                 />
               )}
             </div>
@@ -65,7 +65,7 @@ export function HomeSections() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-12 py-14 md:py-20 border-b border-[#D8D7D1] items-start">
             {/* Left: Homemade */}
             <article className="lg:col-span-7 group relative space-y-5">
-              <div className="w-full overflow-hidden rounded-[4px] border border-[#D8D7D1] bg-[#FFFFFF] p-6 sm:p-8">
+              <div className="w-full overflow-hidden rounded-[4px] border border-[#D8D7D1] bg-[#ECEBE4]">
                 {homemade.hero && (
                   <Image
                     src={homemade.hero.src}
@@ -93,31 +93,23 @@ export function HomeSections() {
               </div>
             </article>
 
-            {/* Right: IIT Kanpur C3iHub cybersecurity collection with direct subproject links */}
+            {/* Right: IIT Kanpur C3iHub cybersecurity collection with editorial cover and subproject links */}
             <article className="lg:col-span-5 flex flex-col justify-between space-y-6">
-              <div className="rounded-[4px] border border-[#D8D7D1] bg-[#ECEBE4] p-6 sm:p-8 space-y-5">
-                <p className="type-meta text-[#555555]">
-                  Three cybersecurity interfaces designed with researchers and engineers
-                </p>
-
-                <ul className="divide-y divide-[#D8D7D1] border-t border-b border-[#D8D7D1]">
-                  {(c3ihub.subProjects || []).map((sub) => (
-                    <li key={sub.id}>
-                      <Link
-                        href={`/work/${c3ihub.slug}#${sub.id}`}
-                        className="group/sub block py-4 transition-colors duration-150"
-                      >
-                        <span className="text-[18px] font-medium text-[#171717] group-hover/sub:text-[#244BFF] block">
-                          {sub.title}
-                        </span>
-                        <span className="text-[16px] text-[#555555] leading-[1.5] block mt-1">
-                          {sub.summary}
-                        </span>
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </div>
+              {c3ihub.hero && (
+                <Link
+                  href={`/work/${c3ihub.slug}`}
+                  className="group/c3i block w-full overflow-hidden rounded-[4px] border border-[#D8D7D1] bg-[#ECEBE4] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#244BFF]"
+                >
+                  <Image
+                    src={c3ihub.hero.src}
+                    alt={c3ihub.hero.alt}
+                    width={c3ihub.hero.width}
+                    height={c3ihub.hero.height}
+                    sizes="(max-width: 1024px) 100vw, 40vw"
+                    className="w-full h-auto block transition-transform duration-300 ease-[cubic-bezier(0.2,0.8,0.2,1)] group-hover/c3i:scale-[1.015]"
+                  />
+                </Link>
+              )}
 
               <div className="space-y-3">
                 <p className="type-meta text-[#555555]">{c3ihub.name}</p>
@@ -132,6 +124,24 @@ export function HomeSections() {
                 <p className="type-body-secondary">{c3ihub.summary}</p>
                 <p className="type-meta text-[#555555]">{c3ihub.contextLine}</p>
               </div>
+
+              <ul className="divide-y divide-[#D8D7D1] border-t border-b border-[#D8D7D1]">
+                {(c3ihub.subProjects || []).map((sub) => (
+                  <li key={sub.id}>
+                    <Link
+                      href={`/work/${c3ihub.slug}#${sub.id}`}
+                      className="group/sub flex items-baseline justify-between gap-4 py-3.5 transition-colors duration-150"
+                    >
+                      <span className="text-[16px] font-medium text-[#171717] group-hover/sub:text-[#244BFF]">
+                        {sub.title}
+                      </span>
+                      <span className="text-[15px] text-[#555555] shrink-0 group-hover/sub:text-[#244BFF]">
+                        →
+                      </span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
             </article>
           </div>
 
@@ -181,7 +191,7 @@ export function HomeSections() {
                       Company value
                     </dt>
                     <dd className="sm:col-span-8 text-[16px] text-[#555555] leading-[1.55]">
-                      Brand-agnostic semantic tokens adapt to any company identity while covering SaaS, AI, commerce, booking, and enterprise workflows.
+                      Brand-agnostic semantic tokens adapt to any company identity and pair cleanly with enterprise workflows (including teams standardizing on SAP Fiori and ServiceNow UI kits).
                     </dd>
                   </div>
                   <div className="py-3.5 grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-4 items-baseline">
@@ -213,39 +223,46 @@ export function HomeSections() {
               <p className="type-meta text-[#555555]">{kdaTdr.contextLine}</p>
             </div>
 
-            <div className="lg:col-span-7">
-              <div className="rounded-[4px] border border-[#D8D7D1] bg-[#FFFFFF] p-6 sm:p-8 space-y-5">
-                <p className="text-[18px] font-medium text-[#171717]">
-                  Translating public-sector land procurement policy into multi-role workflows
-                </p>
+            <div className="lg:col-span-7 space-y-6">
+              {kdaTdr.hero && (
+                <div className="w-full overflow-hidden rounded-[4px] border border-[#D8D7D1] bg-[#ECEBE4]">
+                  <Image
+                    src={kdaTdr.hero.src}
+                    alt={kdaTdr.hero.alt}
+                    width={kdaTdr.hero.width}
+                    height={kdaTdr.hero.height}
+                    sizes="(max-width: 1024px) 100vw, 56vw"
+                    className="w-full h-auto block transition-transform duration-300 ease-[cubic-bezier(0.2,0.8,0.2,1)] group-hover:scale-[1.015]"
+                  />
+                </div>
+              )}
 
-                <dl className="divide-y divide-[#D8D7D1] border-t border-[#D8D7D1]">
-                  <div className="py-4 grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-4 items-baseline">
-                    <dt className="sm:col-span-4 text-[16px] font-medium text-[#171717]">
-                      Policy structure
-                    </dt>
-                    <dd className="sm:col-span-8 text-[16px] text-[#555555] leading-[1.55]">
-                      Preserved administrative accuracy across land acquisition and development rights issuance.
-                    </dd>
-                  </div>
-                  <div className="py-4 grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-4 items-baseline">
-                    <dt className="sm:col-span-4 text-[16px] font-medium text-[#171717]">
-                      Multi-role IA
-                    </dt>
-                    <dd className="sm:col-span-8 text-[16px] text-[#555555] leading-[1.55]">
-                      Mapped role dependencies, current application state, and clear next actions.
-                    </dd>
-                  </div>
-                  <div className="pt-4 grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-4 items-baseline">
-                    <dt className="sm:col-span-4 text-[16px] font-medium text-[#171717]">
-                      Delivery scope
-                    </dt>
-                    <dd className="sm:col-span-8 text-[16px] text-[#555555] leading-[1.55]">
-                      More than 80 high-fidelity review screens and end-to-end flows produced in one week.
-                    </dd>
-                  </div>
-                </dl>
-              </div>
+              <dl className="divide-y divide-[#D8D7D1] border-t border-b border-[#D8D7D1]">
+                <div className="py-3.5 grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-4 items-baseline">
+                  <dt className="sm:col-span-4 text-[16px] font-medium text-[#171717]">
+                    Policy structure
+                  </dt>
+                  <dd className="sm:col-span-8 text-[16px] text-[#555555] leading-[1.55]">
+                    Preserved administrative accuracy across land acquisition and development rights issuance.
+                  </dd>
+                </div>
+                <div className="py-3.5 grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-4 items-baseline">
+                  <dt className="sm:col-span-4 text-[16px] font-medium text-[#171717]">
+                    Multi-role IA
+                  </dt>
+                  <dd className="sm:col-span-8 text-[16px] text-[#555555] leading-[1.55]">
+                    Mapped role dependencies, current application state, and clear next actions.
+                  </dd>
+                </div>
+                <div className="py-3.5 grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-4 items-baseline">
+                  <dt className="sm:col-span-4 text-[16px] font-medium text-[#171717]">
+                    Delivery scope
+                  </dt>
+                  <dd className="sm:col-span-8 text-[16px] text-[#555555] leading-[1.55]">
+                    More than 80 high-fidelity review screens and end-to-end flows produced in one week.
+                  </dd>
+                </div>
+              </dl>
             </div>
           </article>
         </div>
@@ -259,51 +276,66 @@ export function HomeSections() {
           </h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16">
-            <article className="group relative flex flex-col justify-between pt-6 border-t border-[#D8D7D1] space-y-5">
-              <div className="space-y-4">
-                <div className="min-h-[36px] flex items-center gap-3">
-                  <div className="w-9 h-9 rounded-[4px] border border-[#D8D7D1] bg-[#FFFFFF] flex items-center justify-center p-1 shrink-0">
+            <article className="group relative flex flex-col justify-between space-y-5">
+              <div className="space-y-5">
+                {nadiPulse.hero && (
+                  <div className="w-full overflow-hidden rounded-[4px] border border-[#D8D7D1] bg-[#ECEBE4]">
                     <Image
-                      src="/images/nadi-pulse/nadi-pulse-logo.png"
-                      alt="Nadi Pulse emblem"
-                      width={28}
-                      height={28}
-                      className="w-full h-full object-contain"
+                      src={nadiPulse.hero.src}
+                      alt={nadiPulse.hero.alt}
+                      width={nadiPulse.hero.width}
+                      height={nadiPulse.hero.height}
+                      sizes="(max-width: 768px) 100vw, 46vw"
+                      className="w-full h-auto block transition-transform duration-300 ease-[cubic-bezier(0.2,0.8,0.2,1)] group-hover:scale-[1.015]"
                     />
                   </div>
-                  <p className="type-meta text-[#555555]">{nadiPulse.name}</p>
-                </div>
+                )}
 
-                <h3 className="type-project-title text-[#171717]">
-                  <Link
-                    href={`/work/${nadiPulse.slug}`}
-                    className="after:absolute after:inset-0 group-hover:text-[#244BFF] transition-colors duration-150 focus-visible:outline-none focus-visible:underline focus-visible:decoration-[#244BFF] focus-visible:decoration-2 focus-visible:underline-offset-[5px]"
-                  >
-                    {nadiPulse.title}
-                  </Link>
-                </h3>
-                <p className="type-body-secondary">{nadiPulse.summary}</p>
+                <div className="space-y-3">
+                  <p className="type-meta text-[#555555]">{nadiPulse.name}</p>
+                  <h3 className="type-project-title text-[#171717]">
+                    <Link
+                      href={`/work/${nadiPulse.slug}`}
+                      className="after:absolute after:inset-0 group-hover:text-[#244BFF] transition-colors duration-150 focus-visible:outline-none focus-visible:underline focus-visible:decoration-[#244BFF] focus-visible:decoration-2 focus-visible:underline-offset-[5px]"
+                    >
+                      {nadiPulse.title}
+                    </Link>
+                  </h3>
+                  <p className="type-body-secondary">{nadiPulse.summary}</p>
+                </div>
               </div>
-              <p className="type-meta text-[#555555] pt-2">{nadiPulse.contextLine}</p>
+              <p className="type-meta text-[#555555] pt-1">{nadiPulse.contextLine}</p>
             </article>
 
-            <article className="group relative flex flex-col justify-between pt-6 border-t border-[#D8D7D1] space-y-5">
-              <div className="space-y-4">
-                <div className="min-h-[36px] flex items-center">
-                  <p className="type-meta text-[#555555]">{axalPower.name}</p>
-                </div>
+            <article className="group relative flex flex-col justify-between space-y-5">
+              <div className="space-y-5">
+                {axalPower.hero && (
+                  <div className="w-full overflow-hidden rounded-[4px] border border-[#D8D7D1] bg-[#ECEBE4]">
+                    <Image
+                      src={axalPower.hero.src}
+                      alt={axalPower.hero.alt}
+                      width={axalPower.hero.width}
+                      height={axalPower.hero.height}
+                      sizes="(max-width: 768px) 100vw, 46vw"
+                      className="w-full h-auto block transition-transform duration-300 ease-[cubic-bezier(0.2,0.8,0.2,1)] group-hover:scale-[1.015]"
+                    />
+                  </div>
+                )}
 
-                <h3 className="type-project-title text-[#171717]">
-                  <Link
-                    href={`/work/${axalPower.slug}`}
-                    className="after:absolute after:inset-0 group-hover:text-[#244BFF] transition-colors duration-150 focus-visible:outline-none focus-visible:underline focus-visible:decoration-[#244BFF] focus-visible:decoration-2 focus-visible:underline-offset-[5px]"
-                  >
-                    {axalPower.title}
-                  </Link>
-                </h3>
-                <p className="type-body-secondary">{axalPower.summary}</p>
+                <div className="space-y-3">
+                  <p className="type-meta text-[#555555]">{axalPower.name}</p>
+                  <h3 className="type-project-title text-[#171717]">
+                    <Link
+                      href={`/work/${axalPower.slug}`}
+                      className="after:absolute after:inset-0 group-hover:text-[#244BFF] transition-colors duration-150 focus-visible:outline-none focus-visible:underline focus-visible:decoration-[#244BFF] focus-visible:decoration-2 focus-visible:underline-offset-[5px]"
+                    >
+                      {axalPower.title}
+                    </Link>
+                  </h3>
+                  <p className="type-body-secondary">{axalPower.summary}</p>
+                </div>
               </div>
-              <p className="type-meta text-[#555555] pt-2">{axalPower.contextLine}</p>
+              <p className="type-meta text-[#555555] pt-1">{axalPower.contextLine}</p>
             </article>
           </div>
         </div>

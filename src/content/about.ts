@@ -25,8 +25,31 @@ export const ABOUT_CONTENT = {
     paragraphs: [
       "Working and studying across India, the United States, and the Netherlands taught me to stay curious in unfamiliar domains rather than relying on assumptions. Starting in Computer Science gave me fluency in how software systems are structured, where technical constraints actually sit, and how to collaborate directly with engineers without losing design intent.",
       "Completing my Master's in Interaction Technology at the University of Twente deepened that foundation with empirical user research, human-machine interaction, and behavioural design. Whether mapping a public-sector land platform, structuring cybersecurity workflows at IIT Kanpur, or evaluating XR hoist assistance with assembly workers, I prefer testing ideas through tangible prototypes and honest evidence.",
+      "Alongside building custom Figma design systems from scratch, I have hands-on experience working with established enterprise ecosystems including SAP Fiori, SAP UI kits, and ServiceNow UI kits, translating complex operational workflows cleanly into platform-native patterns and accessible component standards.",
     ],
   },
+  capabilities: [
+    {
+      area: "Design systems & enterprise UI kits",
+      details:
+        "Figma Variables, Auto Layout and Slots, Universal Design System, SAP Fiori, SAP UI kits, and ServiceNow UI kits",
+    },
+    {
+      area: "Product & interaction design",
+      details:
+        "Interaction design, user flows, information architecture, wireframing, high-fidelity UI, responsive web and mobile, and accessibility",
+    },
+    {
+      area: "User research & evaluation",
+      details:
+        "Interviews, journey mapping, moderated usability testing, thematic analysis, and statistical analysis (R and SPSS)",
+    },
+    {
+      area: "Prototyping & technical tools",
+      details:
+        "Figma, FigJam, Adobe Creative Suite, React Native, Next.js, HTML, CSS, Unity, and Meta Quest 3",
+    },
+  ],
   aiWorkflow: {
     heading: "How I work with AI",
     body: "I use different AI tools depending on the problem. ChatGPT supports my research, language and critical review; Claude helps me explore complex requirements and analytical alternatives; and Google Antigravity helps me develop, test and refine functional prototypes. My computer science background helps me assess technical feasibility and critically evaluate generated outputs. I retain responsibility for design decisions, privacy, security considerations and the final experience. I treat AI as a tool for exploration and implementation, not as a substitute for user evidence or design judgment.",

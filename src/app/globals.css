@@ -221,6 +221,22 @@ body {
   text-decoration-color: var(--accent);
 }
 
+/* Kinetic hairline timer for Live Projects editorial stage */
+@keyframes live-progress-fill {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.live-progress-bar {
+  animation-name: live-progress-fill;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+
 /* Reduced motion compliance */
 @media (prefers-reduced-motion: reduce) {
   html {

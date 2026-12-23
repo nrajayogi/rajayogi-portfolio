@@ -165,13 +165,13 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     status: "Completed MSc thesis; functional Meta Quest 3 MR prototype evaluated in within-subjects study (n = 15)",
     featuredTier: "flagship",
     hero: {
-      src: "/images/lift-me-up/thesis-mr-below-knee.webp",
-      alt: "Meta Quest 3 mixed-reality passthrough view showing a suspended virtual adapted bicycle frame, spatial rotation gizmos, live 175 cm ergonomic posture skeleton, and a Below-Knee lift suggestion HUD inside the real room.",
+      src: "/images/covers/cover-van-raam.webp",
+      alt: "Minimalist architectural orthographic illustration of an adapted bicycle frame suspended along a cobalt golden-zone balance horizon with subtle ergonomic reach arcs.",
       caption:
-        "Live Meta Quest 3 mixed-reality passthrough view of the Lift Me Up workstation: suspended bicycle frame with spatial manipulation gizmos alongside real-time stature-calibrated posture telemetry and lift suggestions.",
+        "Editorial cover representing shared hoist initiative: keeping an adapted bicycle frame balanced inside the assembly worker's ergonomic golden zone.",
       width: 1600,
       height: 900,
-      surface: "dark",
+      surface: "paper",
       layout: "wide",
     },
     overview: [
@@ -210,6 +210,16 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
           "Framing the hoist's behavior itself as the interaction object led to three testable sub-questions: which cues and modalities allow steering without leaving the task (SQ1), how timing should adapt across assembly phases (SQ2), and which design choices preserve authority when a machine takes initiative (SQ3).",
         ],
         media: [
+          {
+            src: "/images/lift-me-up/thesis-mr-below-knee.webp",
+            alt: "Meta Quest 3 mixed-reality passthrough view showing a suspended virtual adapted bicycle frame, spatial rotation gizmos, live 175 cm ergonomic posture skeleton, and a Below-Knee lift suggestion HUD inside the real room.",
+            caption:
+              "Live Meta Quest 3 mixed-reality passthrough view of the Lift Me Up workstation: suspended bicycle frame with spatial manipulation gizmos alongside real-time stature-calibrated posture telemetry and lift suggestions.",
+            width: 1600,
+            height: 900,
+            surface: "dark",
+            layout: "wide",
+          },
           {
             src: "/images/lift-me-up/thesis-iterations-map.webp",
             alt: "Diagram mapping nine Unity XR implementation iterations from RQ1 to RQ2 across two tracks: making the worker's body legible (locomotion fixes, DINED anthropometric scaling, full-body tracking, avatar retargeting, calibration) and making the hoist shareable (physics rope, golden-zone reach calculator, mixed-reality HUD, voice and gesture initiative layer).",
@@ -473,13 +483,13 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     status: "Live on Apple App Store & Google Play (consumer app); pickup incentives evaluated in moderated group study",
     featuredTier: "flagship",
     hero: {
-      src: "/images/homemade/homemade-rewards-dashboard.png",
-      alt: "Three mobile prototype screens from the Homemade Rewards Program showing level progress, Homemade and partner coupons, and daily challenge streaks.",
+      src: "/images/covers/cover-homemade.webp",
+      alt: "Minimalist architectural illustration for Homemade featuring the official Homemade emblem, a matte ceramic bowl with a warm terracotta accent, concentric neighborhood pickup radius rings, and subtle botanical accents over a street grid.",
       caption:
-        "Functional React Native prototype screens used during moderated group evaluation to test reward legibility, coupon claiming, and progress mechanics. Displayed CO2 and point figures are prototype test values rather than measured field impact.",
-      width: 1530,
-      height: 792,
-      surface: "light",
+        "Editorial cover pairing the Homemade brand mark with neighborhood pickup radius geometry.",
+      width: 1600,
+      height: 900,
+      surface: "paper",
       layout: "wide",
     },
     overview: [
@@ -596,6 +606,16 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
           note: "Fixed conversion: 1 RP = €0.01 (100 RP = €1.00). Ten seasonal levels reset every 3 months (0 to 3,500 RP, up to +100% level bonus) and unlock fixed coupons (€2 to €15 off) priced at a 10% RP discount. Active travel bonuses reward walking and cycling without penalising users who need delivery.",
         },
         media: [
+          {
+            src: "/images/homemade/homemade-rewards-dashboard.png",
+            alt: "Three mobile prototype screens from the Homemade Rewards Program showing level progress, Homemade and partner coupons, and daily challenge streaks.",
+            caption:
+              "Functional React Native prototype screens used during moderated group evaluation to test reward legibility, coupon claiming, and progress mechanics. Displayed CO2 and point figures are prototype test values rather than measured field impact.",
+            width: 1530,
+            height: 792,
+            surface: "light",
+            layout: "wide",
+          },
           {
             src: "/images/homemade/homemade-chatbot.png",
             alt: "Two mobile screens of the Homemade assistant Sanne answering kitchen queries and refusing a request for chefs' private payment details.",
@@ -814,12 +834,12 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     status: "Active v0.1 library (16 populated specification pages; playground & changelog shells staged)",
     featuredTier: "flagship",
     hero: {
-      src: "/images/design-system/uds-hero-showcase.webp",
-      alt: "Three authentic boards exported from Universal Design System v0.1 in Figma: a linked Operations analytics dashboard with KPI cards, grayscale multi-series charts, and sortable data table on the left; a Lo-Fi Light and Dark button state matrix top right; and a six-panel semantic mode demonstration combining Light and Dark themes across Compact, Comfortable, and Spacious densities bottom right.",
+      src: "/images/covers/cover-uds.webp",
+      alt: "Minimalist Swiss orthographic illustration of nested modular grid proportions, stacked monochrome Light and Dark surface planes, proportional rulers, and a single electric cobalt alignment axis.",
       caption:
-        "Universal Design System v0.1 in practice: linked dashboard composition, full interactive state matrices in Light and Dark themes, and three-axis semantic modes sharing one component architecture.",
-      width: 1680,
-      height: 933,
+        "Editorial cover representing modular token architecture, Light and Dark polarity, and multi-breakpoint grid geometry.",
+      width: 1600,
+      height: 900,
       surface: "paper",
       layout: "wide",
     },
@@ -895,6 +915,16 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
           },
         ],
         media: [
+          {
+            src: "/images/design-system/uds-hero-showcase.webp",
+            alt: "Three authentic boards exported from Universal Design System v0.1 in Figma: a linked Operations analytics dashboard with KPI cards, grayscale multi-series charts, and sortable data table on the left; a Lo-Fi Light and Dark button state matrix top right; and a six-panel semantic mode demonstration combining Light and Dark themes across Compact, Comfortable, and Spacious densities bottom right.",
+            caption:
+              "Universal Design System v0.1 in practice: linked dashboard composition, full interactive state matrices in Light and Dark themes, and three-axis semantic modes sharing one component architecture.",
+            width: 1680,
+            height: 933,
+            surface: "paper",
+            layout: "wide",
+          },
           {
             src: "/images/design-system/uds-cover-guide.webp",
             alt: "Universal Design System v0.1 Cover and operating guide exported from Figma, showing the three-step Getting started workflow (Inspect first, Assemble with instances, Test before release), six Design principles, and six Naming conventions.",
@@ -1049,7 +1079,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
         heading: "How this benefits a company across any product use case",
         paragraphs: [
           "Most design portfolios show finished screens without showing the operational infrastructure that makes a design team fast and consistent after day one. Bringing a pre-engineered, brand-agnostic foundation into a company shifts how design collaborates with product management and engineering: instead of spending the first two weeks of a project constructing basic controls and debating visual polish prematurely, teams can move straight into domain workflows, usability testing, and edge-case resolution.",
-          "Because the library spans 30 Desktop + Mobile page templates and 19 reusable workflows, ranging from authentication, multi-step onboarding, and e-commerce checkout to data management tables, booking calendars, and human-in-the-loop AI chat, it adapts cleanly across startups, B2B SaaS teams, multi-brand agencies, and enterprise product organizations.",
+          "Because the library spans 30 Desktop + Mobile page templates and 19 reusable workflows, ranging from authentication, multi-step onboarding, and e-commerce checkout to data management tables, booking calendars, and human-in-the-loop AI chat, it adapts cleanly across startups, B2B SaaS teams, multi-brand agencies, and enterprise product organizations. For teams already standardized on enterprise ecosystems such as SAP Fiori, SAP UI kits, or ServiceNow UI kits, the same structural patterns and workflow modules accelerate early UX alignment before translating approved screens into platform-native UI kits.",
         ],
         principles: [
           {
@@ -1283,6 +1313,16 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     period: "July 2022 – June 2024",
     status: "Professional design contributions across three cybersecurity workstreams",
     featuredTier: "flagship",
+    hero: {
+      src: "/images/covers/cover-c3ihub.webp",
+      alt: "Minimalist technical editorial illustration showing fragmented angular noise transforming through concentric geometric analysis rings into structured parallel signal lines with a cobalt focal core.",
+      caption:
+        "Editorial cover illustrating how dense cybersecurity threat signals are filtered into structured, navigable investigative workflows.",
+      width: 1600,
+      height: 900,
+      surface: "paper",
+      layout: "wide",
+    },
     editorialSpecimen: {
       subject: "Three cybersecurity workstreams at C3iHub, IIT Kanpur",
       highlights: [
@@ -1358,6 +1398,16 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     period: "2022 – 2024",
     status: "Design deliverables (80+ high-fidelity screens and end-to-end flows)",
     featuredTier: "flagship",
+    hero: {
+      src: "/images/covers/cover-kda-tdr.webp",
+      alt: "Minimalist isometric architectural cadastral illustration of urban land-parcel grids transitioning via upward elevation vectors into modular architectural volumes with one cobalt parcel and elevated development-rights plane.",
+      caption:
+        "Editorial cover visualizing land-parcel acquisition and Transferable Development Rights (TDR) elevation across urban zoning grids.",
+      width: 1600,
+      height: 900,
+      surface: "paper",
+      layout: "wide",
+    },
     editorialSpecimen: {
       subject: "Transferable Development Rights (TDR) workflow scope",
       highlights: [
@@ -1418,12 +1468,12 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     status: "FigJam ecosystem & IA, low-fidelity wireframes, 60+ Patient & Doctor Figma screens, and build collaboration",
     featuredTier: "additional",
     hero: {
-      src: "/images/nadi-pulse/nadi-pulse-patient-showcase.webp",
-      alt: "Four authentic Nadi Pulse patient mobile screens from Figma showing the Vikriti Dosha Health Profile with Yoga and Sports suggestions, a 60-second Check Nadi capture timer, Past Readings with Vata/Pitta/Kapha gauges and multi-channel pulse waveform, and Morning/Afternoon Appointment slot selection.",
+      src: "/images/covers/cover-nadi-pulse.webp",
+      alt: "Serene minimalist editorial illustration for Nadi Pulse combining the official Nadi Pulse lotus emblem with three intertwined sinusoidal pulse waves converging into a symmetrical geometric lotus medallion.",
       caption:
-        "Core patient journey from the final Figma system: Vikriti Dosha overview, guided 60-second Nadi pulse capture, historical multi-channel waveform telemetry, and appointment slot scheduling.",
-      width: 1680,
-      height: 902,
+        "Editorial cover pairing the Nadi Pulse emblem with three-channel Vata, Pitta, and Kapha pulse waveform harmony.",
+      width: 1600,
+      height: 900,
       surface: "paper",
       layout: "wide",
     },
@@ -1550,6 +1600,16 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
         ],
         media: [
           {
+            src: "/images/nadi-pulse/nadi-pulse-patient-showcase.webp",
+            alt: "Four authentic Nadi Pulse patient mobile screens from Figma showing the Vikriti Dosha Health Profile with Yoga and Sports suggestions, a 60-second Check Nadi capture timer, Past Readings with Vata/Pitta/Kapha gauges and multi-channel pulse waveform, and Morning/Afternoon Appointment slot selection.",
+            caption:
+              "Core patient journey from the final Figma system: Vikriti Dosha overview, guided 60-second Nadi pulse capture, historical multi-channel waveform telemetry, and appointment slot scheduling.",
+            width: 1680,
+            height: 902,
+            surface: "paper",
+            layout: "wide",
+          },
+          {
             src: "/images/nadi-pulse/nadi-pulse-doctor-workflow.webp",
             alt: "Four authentic Nadi Pulse Doctor module screens from Figma showing Welcome Doctor onboarding, Upcoming Appointments queue with 20 appointments and Modify actions, Patient Clinical Profile with Vata/Pitta/Kapha values and report upload, and Doctor 60-second Check Nadi with Show result, Share result, and Add to report controls.",
             caption:
@@ -1589,6 +1649,16 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     period: "April – August 2025",
     status: "Public website design contribution",
     featuredTier: "additional",
+    hero: {
+      src: "/images/covers/cover-axal-power.webp",
+      alt: "Minimalist architectural illustration for AXAL Power combining the official AP emblem with clean parallel electrical conduits and a cobalt power-flow arc entering a charging profile.",
+      caption:
+        "Editorial cover pairing the AXAL Power monogram with structured clean-energy charging flow geometry.",
+      width: 1600,
+      height: 900,
+      surface: "paper",
+      layout: "wide",
+    },
     editorialSpecimen: {
       subject: "AXAL Power public web experience",
       highlights: [
